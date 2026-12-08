@@ -1,0 +1,33 @@
+"campaign_id","brand_id","channel_id","campaign_name","objective","start_date","end_date"
+1,1,1,"REI Brand Terms","Brand",2025-10-01,2026-09-30
+2,1,2,"Hiking Boots - Generic","Prospecting",2025-10-01,2026-09-30
+3,1,2,"Camping Gear - Generic","Conversion",2025-10-01,2026-09-30
+4,1,3,"Social Prospecting - Lookalike Audiences","Prospecting",2025-10-01,2026-09-30
+5,1,3,"Social Conversion - Gear Sale","Conversion",2025-10-01,2026-09-30
+6,1,4,"Outdoor Blogger Network","Conversion",2025-10-01,2026-09-30
+7,1,5,"Site Visitor Retargeting","Retargeting",2025-10-01,2026-09-30
+8,1,6,"Member Newsletter","Lifecycle",2025-10-01,2026-09-30
+9,2,1,"e.l.f. Brand Terms","Brand",2025-10-01,2026-09-30
+10,2,2,"Vegan Makeup - Generic","Prospecting",2025-10-01,2026-09-30
+11,2,2,"Affordable Skincare - Generic","Conversion",2025-10-01,2026-09-30
+12,2,3,"Social Prospecting - New Audiences","Prospecting",2025-10-01,2026-09-30
+13,2,3,"Social Conversion - New Launches","Conversion",2025-10-01,2026-09-30
+14,2,4,"Influencer Coupon Codes","Conversion",2025-10-01,2026-09-30
+15,2,5,"Cart Abandoner Retargeting","Retargeting",2025-10-01,2026-09-30
+16,2,6,"Loyalty Member Emails","Lifecycle",2025-10-01,2026-09-30
+17,3,1,"HelloFresh Brand Terms","Brand",2025-10-01,2026-09-30
+18,3,2,"Meal Kit Delivery - Generic","Prospecting",2025-10-01,2026-09-30
+19,3,2,"Easy Dinner Ideas - Generic","Conversion",2025-10-01,2026-09-30
+20,3,3,"Social Prospecting - Busy Families","Prospecting",2025-10-01,2026-09-30
+21,3,3,"Social Conversion - Summer Offer","Conversion",2026-07-01,2026-09-30
+22,3,4,"Deal Site Partners","Conversion",2025-10-01,2026-09-30
+23,3,5,"Lapsed Subscriber Retargeting","Retargeting",2025-10-01,2026-09-30
+24,3,6,"Weekly Menu Emails","Lifecycle",2025-10-01,2026-09-30
+25,4,1,"Lululemon Brand Terms","Brand",2025-10-01,2026-09-30
+26,4,2,"Yoga Pants - Generic","Prospecting",2025-10-01,2026-09-30
+27,4,2,"Running Shorts - Generic","Conversion",2025-10-01,2026-09-30
+28,4,3,"Social Prospecting - New Audiences","Prospecting",2025-10-01,2026-09-30
+29,4,3,"Social Conversion - Bestsellers","Conversion",2025-10-01,2026-09-30
+30,4,4,"Fitness Creator Affiliates","Conversion",2025-10-01,2026-09-30
+31,4,5,"Product Viewer Retargeting","Retargeting",2025-10-01,2026-09-30
+32,4,6,"Member Emails","Lifecycle",2025-10-01,2026-09-30

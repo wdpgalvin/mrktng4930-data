@@ -1,0 +1,8 @@
+"channel_id","channel_name","channel_type"
+1,"Paid Search - Brand","Paid"
+2,"Paid Search - Non-Brand","Paid"
+3,"Paid Social","Paid"
+4,"Affiliate","Paid"
+5,"Display Retargeting","Paid"
+6,"Email","Owned"
+7,"Organic & Direct","Unpaid"

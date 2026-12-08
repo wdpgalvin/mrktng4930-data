@@ -1,0 +1,71 @@
+"contract_id","contract_name","publisher_id","advertiser_id","product_type","revenue_split","platform_pct","publisher_pct"
+3003,"Anchor - RateScout Purchase Program",9,500685,"Purchase","40/60",40.00,60.00
+3005,"Vantage - RateScout Refinance Program",9,501370,"Refinance","30/70",30.00,70.00
+3009,"Vantage - RateScout Purchase Program",9,501370,"Purchase","35/65",35.00,65.00
+3010,"Crestline - RateScout Refinance Program",9,500959,"Refinance","20/80",20.00,80.00
+3011,"Summit - RateScout Cash-Out Refi Program",9,501644,"Cash-Out Refi","35/65",35.00,65.00
+3015,"Summit - RateScout Refinance Program",9,501644,"Refinance","30/70",30.00,70.00
+3019,"Cascade - LoanCompareHub Refinance Program",5,500137,"Refinance","25/75",25.00,75.00
+3020,"Pinnacle - LoanCompareHub Refinance Program",5,501233,"Refinance","35/65",35.00,65.00
+3021,"Northgate - LoanCompareHub HELOC Program",5,500274,"HELOC","40/60",40.00,60.00
+3023,"Northgate - LoanCompareHub Cash-Out Refi Program",5,500274,"Cash-Out Refi","35/65",35.00,65.00
+3024,"Brightpath - LoanCompareHub HELOC Program",5,500548,"HELOC","35/65",35.00,65.00
+3025,"Brightpath - LoanCompareHub Refinance Program",5,500548,"Refinance","40/60",40.00,60.00
+3027,"Summit - LoanCompareHub Refinance Program",5,501644,"Refinance","35/65",35.00,65.00
+3030,"Summit - LoanCompareHub HELOC Program",5,501644,"HELOC","20/80",20.00,80.00
+3033,"Meridian - LoanCompareHub Cash-Out Refi Program",5,500000,"Cash-Out Refi","30/70",30.00,70.00
+3036,"Founders - LoanCompareHub Refinance Program",5,500822,"Refinance","20/80",20.00,80.00
+3039,"Founders - LoanCompareHub Cash-Out Refi Program",5,500822,"Cash-Out Refi","20/80",20.00,80.00
+3041,"Clearwater - MortgageMatchup HELOC Program",6,501507,"HELOC","40/60",40.00,60.00
+3044,"Brightpath - MortgageMatchup Cash-Out Refi Program",6,500548,"Cash-Out Refi","35/65",35.00,65.00
+3048,"Summit - MortgageMatchup Refinance Program",6,501644,"Refinance","25/75",25.00,75.00
+3052,"Northgate - MortgageMatchup Purchase Program",6,500274,"Purchase","35/65",35.00,65.00
+3054,"Cascade - HomeRateFinder Purchase Program",3,500137,"Purchase","25/75",25.00,75.00
+3056,"Pinnacle - HomeRateFinder HELOC Program",3,501233,"HELOC","20/80",20.00,80.00
+3060,"Pinnacle - HomeRateFinder Refinance Program",3,501233,"Refinance","30/70",30.00,70.00
+3062,"Clearwater - HomeRateFinder Cash-Out Refi Program",3,501507,"Cash-Out Refi","35/65",35.00,65.00
+3064,"Clearwater - HomeRateFinder Refinance Program",3,501507,"Refinance","20/80",20.00,80.00
+3067,"Anchor - HomeRateFinder Refinance Program",3,500685,"Refinance","25/75",25.00,75.00
+3070,"Meridian - QuoteWell Cash-Out Refi Program",7,500000,"Cash-Out Refi","35/65",35.00,65.00
+3074,"Meridian - QuoteWell Purchase Program",7,500000,"Purchase","20/80",20.00,80.00
+3075,"Brightpath - QuoteWell Cash-Out Refi Program",7,500548,"Cash-Out Refi","35/65",35.00,65.00
+3079,"Cascade - QuoteWell Purchase Program",7,500137,"Purchase","30/70",30.00,70.00
+3082,"Cascade - QuoteWell Refinance Program",7,500137,"Refinance","25/75",25.00,75.00
+3084,"Summit - QuoteWell Refinance Program",7,501644,"Refinance","35/65",35.00,65.00
+3086,"Vantage - QuoteWell Cash-Out Refi Program",7,501370,"Cash-Out Refi","30/70",30.00,70.00
+3090,"Pinnacle - QuoteWell HELOC Program",7,501233,"HELOC","25/75",25.00,75.00
+3092,"Pinnacle - QuoteWell Refinance Program",7,501233,"Refinance","25/75",25.00,75.00
+3093,"Anchor - BorrowSmart Media Purchase Program",1,500685,"Purchase","35/65",35.00,65.00
+3097,"Anchor - BorrowSmart Media Cash-Out Refi Program",1,500685,"Cash-Out Refi","25/75",25.00,75.00
+3098,"Silverline - BorrowSmart Media HELOC Program",1,500411,"HELOC","30/70",30.00,70.00
+3102,"Silverline - BorrowSmart Media Purchase Program",1,500411,"Purchase","30/70",30.00,70.00
+3105,"Harborview - BorrowSmart Media HELOC Program",1,501096,"HELOC","25/75",25.00,75.00
+3109,"Cascade - BorrowSmart Media HELOC Program",1,500137,"HELOC","20/80",20.00,80.00
+3110,"Clearwater - RatePulse HELOC Program",8,501507,"HELOC","30/70",30.00,70.00
+3112,"Pinnacle - RatePulse Cash-Out Refi Program",8,501233,"Cash-Out Refi","40/60",40.00,60.00
+3114,"Pinnacle - RatePulse Refinance Program",8,501233,"Refinance","25/75",25.00,75.00
+3115,"Cascade - RatePulse Purchase Program",8,500137,"Purchase","20/80",20.00,80.00
+3118,"Vantage - RatePulse Purchase Program",8,501370,"Purchase","40/60",40.00,60.00
+3120,"Vantage - RatePulse Refinance Program",8,501370,"Refinance","40/60",40.00,60.00
+3122,"Silverline - RatePulse Cash-Out Refi Program",8,500411,"Cash-Out Refi","20/80",20.00,80.00
+3125,"Cascade - LendCompare Now Cash-Out Refi Program",4,500137,"Cash-Out Refi","30/70",30.00,70.00
+3126,"Cascade - LendCompare Now HELOC Program",4,500137,"HELOC","35/65",35.00,65.00
+3127,"Meridian - LendCompare Now Refinance Program",4,500000,"Refinance","30/70",30.00,70.00
+3130,"Northgate - LendCompare Now HELOC Program",4,500274,"HELOC","35/65",35.00,65.00
+3132,"Northgate - LendCompare Now Purchase Program",4,500274,"Purchase","40/60",40.00,60.00
+3136,"Harborview - LendCompare Now Refinance Program",4,501096,"Refinance","20/80",20.00,80.00
+3138,"Harborview - LendCompare Now Purchase Program",4,501096,"Purchase","20/80",20.00,80.00
+3140,"Pinnacle - FinRate Explorer Cash-Out Refi Program",2,501233,"Cash-Out Refi","40/60",40.00,60.00
+3141,"Pinnacle - FinRate Explorer Purchase Program",2,501233,"Purchase","25/75",25.00,75.00
+3143,"Clearwater - FinRate Explorer Cash-Out Refi Program",2,501507,"Cash-Out Refi","30/70",30.00,70.00
+3145,"Clearwater - FinRate Explorer HELOC Program",2,501507,"HELOC","20/80",20.00,80.00
+3148,"Anchor - FinRate Explorer Refinance Program",2,500685,"Refinance","25/75",25.00,75.00
+3149,"Harborview - FinRate Explorer Cash-Out Refi Program",2,501096,"Cash-Out Refi","40/60",40.00,60.00
+3151,"Harborview - FinRate Explorer HELOC Program",2,501096,"HELOC","20/80",20.00,80.00
+3152,"Vantage - TrueRate Guide Refinance Program",10,501370,"Refinance","30/70",30.00,70.00
+3156,"Cascade - TrueRate Guide Purchase Program",10,500137,"Purchase","20/80",20.00,80.00
+3158,"Clearwater - TrueRate Guide Cash-Out Refi Program",10,501507,"Cash-Out Refi","40/60",40.00,60.00
+3162,"Clearwater - TrueRate Guide Refinance Program",10,501507,"Refinance","40/60",40.00,60.00
+3163,"Crestline - TrueRate Guide HELOC Program",10,500959,"HELOC","25/75",25.00,75.00
+3164,"Harborview - TrueRate Guide HELOC Program",10,501096,"HELOC","25/75",25.00,75.00
+3165,"Harborview - TrueRate Guide Refinance Program",10,501096,"Refinance","20/80",20.00,80.00

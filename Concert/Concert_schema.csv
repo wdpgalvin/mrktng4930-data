@@ -1,0 +1,8 @@
+﻿"schema_name","table_name","column_id","column_name","data_type","max_length","precision","scale","is_nullable","is_identity","is_computed"
+"dbo","music","1","id","float","8","53","0","True","False","False"
+"dbo","music","2","song_name","nvarchar","510","0","0","True","False","False"
+"dbo","music","3","album ","nvarchar","510","0","0","True","False","False"
+"dbo","music","4","year_of_release","float","8","53","0","True","False","False"
+"dbo","sales","1","album ","nvarchar","510","0","0","True","False","False"
+"dbo","sales","2","year_of_release","float","8","53","0","True","False","False"
+"dbo","sales","3","sales","float","8","53","0","True","False","False"

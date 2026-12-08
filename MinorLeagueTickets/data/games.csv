@@ -1,0 +1,71 @@
+"game_id","game_date","day_of_week","start_time","opponent","promotion_id","weather","game_time_temp_f"
+1,2026-04-09,"Thursday",19:05:00,"Quad River Herons",,"Cold",59
+2,2026-04-10,"Friday",19:05:00,"Quad River Herons",1,"Cold",48
+3,2026-04-11,"Saturday",18:35:00,"Quad River Herons",4,"Cold",50
+4,2026-04-12,"Sunday",13:05:00,"Quad River Herons",,"Rain",49
+5,2026-04-21,"Tuesday",19:05:00,"Ozark Foxhounds",3,"Rain",56
+6,2026-04-22,"Wednesday",19:05:00,"Ozark Foxhounds",,"Clear",60
+7,2026-04-23,"Thursday",19:05:00,"Ozark Foxhounds",14,"Cloudy",55
+8,2026-04-24,"Friday",19:05:00,"Ozark Foxhounds",1,"Clear",52
+9,2026-04-25,"Saturday",18:35:00,"Ozark Foxhounds",5,"Clear",58
+10,2026-04-26,"Sunday",13:05:00,"Ozark Foxhounds",,"Rain",58
+11,2026-05-05,"Tuesday",19:05:00,"Prairie City Pilots",3,"Clear",60
+12,2026-05-06,"Wednesday",19:05:00,"Prairie City Pilots",,"Cold",48
+13,2026-05-07,"Thursday",19:05:00,"Prairie City Pilots",,"Clear",55
+14,2026-05-08,"Friday",19:05:00,"Prairie City Pilots",1,"Clear",59
+15,2026-05-09,"Saturday",18:35:00,"Prairie City Pilots",6,"Rain",62
+16,2026-05-10,"Sunday",13:05:00,"Prairie City Pilots",,"Clear",66
+17,2026-05-19,"Tuesday",19:05:00,"Cedar Valley Owls",3,"Cloudy",77
+18,2026-05-20,"Wednesday",19:05:00,"Cedar Valley Owls",,"Clear",66
+19,2026-05-21,"Thursday",19:05:00,"Cedar Valley Owls",15,"Clear",72
+20,2026-05-22,"Friday",19:05:00,"Cedar Valley Owls",1,"Clear",67
+21,2026-05-23,"Saturday",18:35:00,"Cedar Valley Owls",7,"Clear",85
+22,2026-05-24,"Sunday",13:05:00,"Cedar Valley Owls",8,"Cloudy",69
+23,2026-06-02,"Tuesday",19:05:00,"Big Muddy Catfish",3,"Clear",75
+24,2026-06-03,"Wednesday",19:05:00,"Big Muddy Catfish",,"Cloudy",73
+25,2026-06-04,"Thursday",19:05:00,"Big Muddy Catfish",,"Cloudy",74
+26,2026-06-05,"Friday",19:05:00,"Big Muddy Catfish",1,"Clear",78
+27,2026-06-06,"Saturday",18:35:00,"Big Muddy Catfish",,"Rain",75
+28,2026-06-07,"Sunday",13:05:00,"Big Muddy Catfish",,"Clear",74
+29,2026-06-16,"Tuesday",19:05:00,"Flint Hills Bison",3,"Clear",81
+30,2026-06-17,"Wednesday",19:05:00,"Flint Hills Bison",,"Cloudy",72
+31,2026-06-18,"Thursday",19:05:00,"Flint Hills Bison",,"Clear",75
+32,2026-06-19,"Friday",19:05:00,"Flint Hills Bison",1,"Clear",85
+33,2026-06-20,"Saturday",18:35:00,"Flint Hills Bison",9,"Cloudy",67
+34,2026-06-21,"Sunday",13:05:00,"Flint Hills Bison",16,"Clear",86
+35,2026-06-30,"Tuesday",19:05:00,"Quad River Herons",3,"Clear",77
+36,2026-07-01,"Wednesday",19:05:00,"Quad River Herons",,"Rain",95
+37,2026-07-02,"Thursday",19:05:00,"Quad River Herons",,"Clear",88
+38,2026-07-03,"Friday",19:05:00,"Quad River Herons",1,"Clear",82
+39,2026-07-04,"Saturday",18:35:00,"Quad River Herons",2,"Rain",84
+40,2026-07-05,"Sunday",13:05:00,"Quad River Herons",,"Cloudy",85
+41,2026-07-14,"Tuesday",19:05:00,"Ozark Foxhounds",3,"Clear",86
+42,2026-07-15,"Wednesday",19:05:00,"Ozark Foxhounds",,"Hot",98
+43,2026-07-16,"Thursday",19:05:00,"Ozark Foxhounds",,"Clear",85
+44,2026-07-17,"Friday",19:05:00,"Ozark Foxhounds",1,"Clear",86
+45,2026-07-18,"Saturday",18:35:00,"Ozark Foxhounds",10,"Hot",93
+46,2026-07-19,"Sunday",13:05:00,"Ozark Foxhounds",17,"Hot",97
+47,2026-07-28,"Tuesday",19:05:00,"Prairie City Pilots",3,"Hot",97
+48,2026-07-29,"Wednesday",19:05:00,"Prairie City Pilots",,"Cloudy",89
+49,2026-07-30,"Thursday",19:05:00,"Prairie City Pilots",,"Cloudy",87
+50,2026-07-31,"Friday",19:05:00,"Prairie City Pilots",1,"Hot",96
+51,2026-08-01,"Saturday",18:35:00,"Prairie City Pilots",11,"Hot",97
+52,2026-08-02,"Sunday",13:05:00,"Prairie City Pilots",12,"Hot",96
+53,2026-08-11,"Tuesday",19:05:00,"Cedar Valley Owls",3,"Clear",84
+54,2026-08-12,"Wednesday",19:05:00,"Cedar Valley Owls",,"Cloudy",81
+55,2026-08-13,"Thursday",19:05:00,"Cedar Valley Owls",18,"Clear",89
+56,2026-08-14,"Friday",19:05:00,"Cedar Valley Owls",1,"Clear",83
+57,2026-08-15,"Saturday",18:35:00,"Cedar Valley Owls",13,"Hot",92
+58,2026-08-16,"Sunday",13:05:00,"Cedar Valley Owls",,"Clear",86
+59,2026-08-25,"Tuesday",19:05:00,"Big Muddy Catfish",3,"Hot",93
+60,2026-08-26,"Wednesday",19:05:00,"Big Muddy Catfish",,"Clear",89
+61,2026-08-27,"Thursday",19:05:00,"Big Muddy Catfish",,"Hot",92
+62,2026-08-28,"Friday",19:05:00,"Big Muddy Catfish",1,"Rain",91
+63,2026-08-29,"Saturday",18:35:00,"Big Muddy Catfish",,"Clear",82
+64,2026-08-30,"Sunday",13:05:00,"Big Muddy Catfish",,"Clear",88
+65,2026-09-08,"Tuesday",19:05:00,"Flint Hills Bison",3,"Clear",76
+66,2026-09-09,"Wednesday",19:05:00,"Flint Hills Bison",,"Clear",84
+67,2026-09-10,"Thursday",19:05:00,"Flint Hills Bison",,"Cloudy",79
+68,2026-09-11,"Friday",19:05:00,"Flint Hills Bison",1,"Clear",80
+69,2026-09-12,"Saturday",18:35:00,"Flint Hills Bison",,"Clear",67
+70,2026-09-13,"Sunday",13:05:00,"Flint Hills Bison",19,"Clear",78

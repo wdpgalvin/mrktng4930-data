@@ -1,0 +1,1501 @@
+"account_id","account_type","city","zip_code","signup_date","email_opt_in"
+1001,"Single Game","Kansas City","64111",2026-04-11,0
+1002,"Season","Jefferson City","65109",2023-10-20,1
+1003,"Single Game","St. Louis","63110",2026-04-11,1
+1004,"Single Game","Fayette","65248",2026-04-22,1
+1005,"Single Game","Boonville","65233",2026-03-19,1
+1006,"Single Game","Jefferson City","65109",2026-04-03,0
+1007,"Sponsor","Hallsville","65255",2018-09-19,1
+1008,"Single Game","Ashland","65010",2026-04-08,0
+1009,"Single Game","Hallsville","65255",2026-04-05,1
+1010,"Mini Plan","Columbia","65202",2026-02-06,1
+1011,"Single Game","Jefferson City","65109",2026-04-21,1
+1012,"Single Game","Centralia","65240",2026-04-07,0
+1013,"Single Game","Columbia","65201",2019-03-17,1
+1014,"Single Game","Jefferson City","65101",2026-04-21,1
+1015,"Season","St. Louis","63110",2018-04-25,0
+1016,"Mini Plan","Jefferson City","65109",2025-08-18,1
+1017,"Mini Plan","Columbia","65203",2026-03-23,0
+1018,"Single Game","Columbia","65201",2023-07-14,1
+1019,"Single Game","Jefferson City","65101",2026-04-07,0
+1020,"Single Game","St. Louis","63110",2026-04-22,1
+1021,"Single Game","Centralia","65240",2026-04-09,1
+1022,"Single Game","St. Louis","63110",2026-04-08,1
+1023,"Season","Moberly","65270",2019-05-19,1
+1024,"Single Game","Jefferson City","65101",2026-04-06,1
+1025,"Single Game","Centralia","65240",2025-06-11,1
+1026,"Mini Plan","Fulton","65251",2026-02-13,1
+1027,"Season","Columbia","65202",2024-02-23,1
+1028,"Season","Columbia","65203",2021-08-04,1
+1029,"Season","Moberly","65270",2025-03-29,1
+1030,"Single Game","Moberly","65270",2026-04-09,1
+1031,"Single Game","Ashland","65010",2022-11-14,0
+1032,"Single Game","Jefferson City","65101",2026-04-23,1
+1033,"Single Game","Jefferson City","65101",2026-04-09,0
+1034,"Mini Plan","Jefferson City","65101",2026-02-14,0
+1035,"Season","Centralia","65240",2022-01-22,0
+1036,"Single Game","Jefferson City","65109",2020-06-08,1
+1037,"Single Game","Centralia","65240",2026-04-20,1
+1038,"Season","Jefferson City","65101",2022-07-27,1
+1039,"Single Game","Hallsville","65255",2026-03-30,1
+1040,"Single Game","Jefferson City","65101",2026-04-18,1
+1041,"Single Game","Boonville","65233",2026-04-06,1
+1042,"Single Game","Boonville","65233",2026-04-14,1
+1043,"Mini Plan","Hallsville","65255",2026-03-22,1
+1044,"Single Game","Columbia","65203",2018-05-07,1
+1045,"Single Game","Columbia","65201",2026-04-09,1
+1046,"Single Game","St. Louis","63110",2026-04-02,1
+1047,"Single Game","Jefferson City","65109",2022-01-13,1
+1048,"Single Game","Jefferson City","65101",2026-04-11,0
+1049,"Season","Columbia","65202",2022-02-07,1
+1050,"Group","Jefferson City","65101",2026-03-29,0
+1051,"Mini Plan","Hallsville","65255",2022-01-09,0
+1052,"Single Game","Columbia","65203",2020-09-01,1
+1053,"Single Game","Ashland","65010",2022-02-15,1
+1054,"Single Game","Columbia","65201",2026-04-05,1
+1055,"Single Game","Columbia","65203",2026-04-10,0
+1056,"Season","Columbia","65202",2020-05-14,1
+1057,"Single Game","Columbia","65202",2026-04-24,1
+1058,"Single Game","Jefferson City","65101",2021-10-20,1
+1059,"Single Game","Jefferson City","65101",2021-02-28,1
+1060,"Single Game","Moberly","65270",2026-04-23,1
+1061,"Single Game","Centralia","65240",2024-10-31,1
+1062,"Single Game","Columbia","65203",2026-03-22,1
+1063,"Single Game","Mexico","65265",2026-04-20,1
+1064,"Single Game","Columbia","65202",2019-03-22,1
+1065,"Mini Plan","Columbia","65203",2023-08-09,0
+1066,"Single Game","St. Louis","63110",2020-11-29,1
+1067,"Single Game","Jefferson City","65101",2024-04-25,0
+1068,"Single Game","Columbia","65201",2024-11-20,0
+1069,"Single Game","Fulton","65251",2019-11-16,1
+1070,"Single Game","Moberly","65270",2021-01-08,1
+1071,"Mini Plan","Jefferson City","65101",2026-03-09,0
+1072,"Group","St. Louis","63110",2020-04-24,0
+1073,"Season","Hallsville","65255",2025-05-17,0
+1074,"Single Game","Centralia","65240",2026-04-10,1
+1075,"Single Game","Fayette","65248",2024-07-27,1
+1076,"Season","Mexico","65265",2023-06-14,1
+1077,"Season","Moberly","65270",2020-06-07,1
+1078,"Single Game","Fayette","65248",2026-04-02,1
+1079,"Single Game","St. Louis","63110",2026-03-23,1
+1080,"Single Game","Moberly","65270",2026-04-10,0
+1081,"Single Game","Centralia","65240",2021-01-01,0
+1082,"Single Game","Jefferson City","65109",2026-04-21,0
+1083,"Single Game","Columbia","65203",2026-04-12,0
+1084,"Group","Centralia","65240",2026-03-27,0
+1085,"Single Game","Centralia","65240",2024-07-11,0
+1086,"Season","St. Louis","63110",2019-07-08,1
+1087,"Single Game","Moberly","65270",2026-04-11,1
+1088,"Single Game","Centralia","65240",2026-04-09,0
+1089,"Single Game","Fayette","65248",2026-04-03,0
+1090,"Season","Ashland","65010",2021-12-23,0
+1091,"Season","Boonville","65233",2019-12-20,1
+1092,"Season","Moberly","65270",2023-02-20,0
+1093,"Single Game","Ashland","65010",2018-11-11,1
+1094,"Single Game","Fayette","65248",2026-04-10,0
+1095,"Single Game","Moberly","65270",2026-04-10,1
+1096,"Mini Plan","St. Louis","63110",2026-03-04,1
+1097,"Single Game","Columbia","65203",2026-04-11,1
+1098,"Mini Plan","Mexico","65265",2025-10-14,1
+1099,"Single Game","Columbia","65201",2026-04-09,1
+1100,"Single Game","Columbia","65202",2023-09-09,0
+1101,"Single Game","Columbia","65202",2026-04-19,0
+1102,"Single Game","Columbia","65201",2020-08-11,1
+1103,"Single Game","Columbia","65203",2026-03-20,1
+1104,"Single Game","Jefferson City","65101",2026-04-05,1
+1105,"Single Game","Moberly","65270",2026-04-10,1
+1106,"Season","Columbia","65203",2024-11-24,1
+1107,"Single Game","Columbia","65203",2023-09-15,1
+1108,"Single Game","Mexico","65265",2026-04-21,1
+1109,"Single Game","St. Louis","63110",2026-04-09,1
+1110,"Mini Plan","Columbia","65202",2026-03-24,1
+1111,"Single Game","Columbia","65203",2018-09-05,1
+1112,"Single Game","Jefferson City","65101",2026-03-31,0
+1113,"Season","Columbia","65202",2025-07-29,1
+1114,"Single Game","Fulton","65251",2026-04-07,1
+1115,"Single Game","Moberly","65270",2026-04-11,1
+1116,"Single Game","Jefferson City","65101",2019-03-23,1
+1117,"Season","St. Louis","63110",2018-07-07,1
+1118,"Season","Fayette","65248",2019-06-15,1
+1119,"Season","Ashland","65010",2022-09-28,0
+1120,"Single Game","St. Louis","63110",2026-03-30,1
+1121,"Group","Kansas City","64111",2026-05-15,1
+1122,"Single Game","Boonville","65233",2026-04-16,0
+1123,"Season","Fulton","65251",2019-12-30,0
+1124,"Single Game","Boonville","65233",2026-04-09,0
+1125,"Single Game","Fayette","65248",2026-04-06,1
+1126,"Single Game","Ashland","65010",2023-10-11,0
+1127,"Single Game","Moberly","65270",2018-12-21,1
+1128,"Season","Fulton","65251",2020-03-16,0
+1129,"Single Game","Fulton","65251",2026-04-21,0
+1130,"Single Game","Jefferson City","65109",2026-04-06,1
+1131,"Mini Plan","Moberly","65270",2026-03-23,1
+1132,"Single Game","Centralia","65240",2026-03-29,1
+1133,"Group","Columbia","65202",2025-10-21,1
+1134,"Single Game","Hallsville","65255",2026-04-21,0
+1135,"Season","Columbia","65201",2025-10-13,0
+1136,"Single Game","Jefferson City","65109",2026-04-02,0
+1137,"Single Game","Hallsville","65255",2026-04-12,1
+1138,"Single Game","Jefferson City","65109",2026-04-06,0
+1139,"Single Game","Fayette","65248",2026-04-09,0
+1140,"Single Game","Ashland","65010",2026-04-10,1
+1141,"Single Game","Columbia","65201",2026-04-10,1
+1142,"Single Game","Moberly","65270",2021-07-15,1
+1143,"Single Game","Moberly","65270",2026-04-15,1
+1144,"Single Game","Hallsville","65255",2026-04-14,0
+1145,"Mini Plan","Hallsville","65255",2026-03-31,1
+1146,"Season","Fulton","65251",2021-06-05,0
+1147,"Mini Plan","Centralia","65240",2026-02-24,1
+1148,"Single Game","Columbia","65203",2024-12-09,1
+1149,"Single Game","Columbia","65203",2026-04-06,0
+1150,"Single Game","Columbia","65203",2026-04-10,0
+1151,"Mini Plan","Columbia","65202",2026-02-09,1
+1152,"Single Game","Jefferson City","65101",2026-04-11,1
+1153,"Single Game","Centralia","65240",2026-04-10,0
+1154,"Single Game","Mexico","65265",2026-04-19,0
+1155,"Single Game","Hallsville","65255",2025-09-30,0
+1156,"Single Game","Boonville","65233",2026-03-20,1
+1157,"Season","Moberly","65270",2022-10-15,1
+1158,"Single Game","Hallsville","65255",2020-06-07,1
+1159,"Single Game","Jefferson City","65109",2026-04-04,0
+1160,"Season","Hallsville","65255",2021-09-08,1
+1161,"Single Game","Boonville","65233",2026-04-20,1
+1162,"Single Game","Boonville","65233",2024-08-09,0
+1163,"Single Game","Hallsville","65255",2026-04-08,1
+1164,"Single Game","Fayette","65248",2023-08-04,0
+1165,"Single Game","Columbia","65201",2026-04-10,1
+1166,"Mini Plan","Jefferson City","65109",2021-02-06,1
+1167,"Season","Columbia","65203",2019-02-22,0
+1168,"Single Game","Kansas City","64111",2024-08-09,0
+1169,"Single Game","Jefferson City","65101",2026-04-23,1
+1170,"Single Game","Kansas City","64111",2026-04-01,0
+1171,"Mini Plan","Columbia","65203",2026-03-02,0
+1172,"Single Game","Kansas City","64111",2020-06-26,1
+1173,"Single Game","Mexico","65265",2022-12-05,1
+1174,"Single Game","Jefferson City","65101",2026-03-24,1
+1175,"Season","St. Louis","63110",2021-01-10,1
+1176,"Mini Plan","Jefferson City","65109",2021-04-21,0
+1177,"Single Game","Jefferson City","65101",2023-07-24,0
+1178,"Single Game","Fulton","65251",2018-08-14,1
+1179,"Single Game","Kansas City","64111",2026-03-26,0
+1180,"Single Game","Jefferson City","65109",2026-04-15,1
+1181,"Single Game","Columbia","65201",2026-04-10,1
+1182,"Mini Plan","St. Louis","63110",2024-02-19,1
+1183,"Single Game","Kansas City","64111",2026-04-10,1
+1184,"Mini Plan","Columbia","65202",2022-12-24,1
+1185,"Single Game","Columbia","65203",2020-08-11,0
+1186,"Season","Jefferson City","65109",2019-07-05,1
+1187,"Group","Columbia","65201",2026-05-15,1
+1188,"Single Game","Moberly","65270",2026-04-21,1
+1189,"Single Game","Moberly","65270",2026-04-24,0
+1190,"Single Game","Columbia","65202",2026-04-03,0
+1191,"Mini Plan","Kansas City","64111",2022-12-08,1
+1192,"Single Game","Columbia","65203",2026-04-07,1
+1193,"Single Game","Columbia","65201",2026-04-11,0
+1194,"Single Game","Hallsville","65255",2026-03-27,0
+1195,"Single Game","Ashland","65010",2026-04-19,1
+1196,"Single Game","Fulton","65251",2026-04-05,0
+1197,"Single Game","Boonville","65233",2023-01-03,0
+1198,"Single Game","Fulton","65251",2026-04-09,1
+1199,"Single Game","Columbia","65203",2026-04-11,1
+1200,"Season","Jefferson City","65109",2020-02-14,1
+1201,"Single Game","Columbia","65202",2020-09-24,1
+1202,"Single Game","Moberly","65270",2026-04-11,0
+1203,"Single Game","St. Louis","63110",2026-04-20,1
+1204,"Single Game","Kansas City","64111",2025-01-06,1
+1205,"Single Game","Jefferson City","65109",2026-04-17,1
+1206,"Single Game","Mexico","65265",2019-09-21,1
+1207,"Single Game","Jefferson City","65101",2026-03-29,1
+1208,"Mini Plan","Jefferson City","65109",2019-08-09,0
+1209,"Single Game","Columbia","65201",2020-12-27,1
+1210,"Single Game","Centralia","65240",2026-03-26,0
+1211,"Season","Jefferson City","65101",2023-05-14,0
+1212,"Mini Plan","Fayette","65248",2025-07-05,1
+1213,"Single Game","Mexico","65265",2026-04-19,1
+1214,"Single Game","Fayette","65248",2020-11-08,1
+1215,"Group","Centralia","65240",2021-10-29,1
+1216,"Single Game","Centralia","65240",2026-04-05,1
+1217,"Single Game","Mexico","65265",2026-04-11,1
+1218,"Single Game","Columbia","65203",2024-10-17,0
+1219,"Season","Columbia","65203",2018-04-05,1
+1220,"Single Game","Boonville","65233",2020-12-16,1
+1221,"Single Game","Jefferson City","65109",2026-04-22,1
+1222,"Season","Jefferson City","65109",2021-01-22,0
+1223,"Single Game","St. Louis","63110",2026-04-23,1
+1224,"Single Game","Hallsville","65255",2026-03-27,1
+1225,"Single Game","Fayette","65248",2022-07-16,1
+1226,"Single Game","Boonville","65233",2026-04-11,1
+1227,"Single Game","Hallsville","65255",2026-04-21,0
+1228,"Single Game","Jefferson City","65101",2026-04-04,1
+1229,"Single Game","St. Louis","63110",2026-04-09,1
+1230,"Single Game","Centralia","65240",2026-04-07,1
+1231,"Mini Plan","Columbia","65202",2026-02-18,0
+1232,"Single Game","Columbia","65201",2026-04-11,1
+1233,"Season","Mexico","65265",2019-02-25,1
+1234,"Single Game","Columbia","65201",2020-08-10,0
+1235,"Single Game","Kansas City","64111",2026-04-21,0
+1236,"Single Game","Fayette","65248",2026-04-06,1
+1237,"Single Game","Boonville","65233",2026-04-07,0
+1238,"Mini Plan","St. Louis","63110",2026-03-16,1
+1239,"Season","Columbia","65202",2018-12-05,1
+1240,"Single Game","Columbia","65203",2026-03-31,0
+1241,"Single Game","Fayette","65248",2026-03-26,1
+1242,"Single Game","Hallsville","65255",2026-04-10,0
+1243,"Single Game","Fulton","65251",2025-12-10,1
+1244,"Season","Columbia","65201",2022-12-18,1
+1245,"Season","Jefferson City","65101",2019-11-22,1
+1246,"Single Game","Fulton","65251",2026-04-09,0
+1247,"Single Game","Fayette","65248",2019-03-04,0
+1248,"Single Game","Boonville","65233",2019-04-06,0
+1249,"Single Game","Jefferson City","65109",2026-04-23,1
+1250,"Single Game","Mexico","65265",2026-03-25,1
+1251,"Single Game","Ashland","65010",2026-04-06,0
+1252,"Single Game","Jefferson City","65109",2026-04-08,1
+1253,"Mini Plan","Boonville","65233",2026-03-23,1
+1254,"Season","Ashland","65010",2021-10-03,0
+1255,"Single Game","Hallsville","65255",2026-04-02,1
+1256,"Single Game","Fulton","65251",2018-05-23,1
+1257,"Single Game","Columbia","65203",2018-07-26,1
+1258,"Single Game","St. Louis","63110",2026-04-13,1
+1259,"Single Game","Ashland","65010",2026-04-08,1
+1260,"Single Game","Kansas City","64111",2026-04-22,1
+1261,"Single Game","Columbia","65201",2026-04-24,0
+1262,"Single Game","Centralia","65240",2025-11-07,1
+1263,"Season","Centralia","65240",2018-06-08,1
+1264,"Mini Plan","Jefferson City","65101",2019-03-01,0
+1265,"Season","Jefferson City","65109",2024-02-24,0
+1266,"Single Game","Mexico","65265",2026-04-08,1
+1267,"Mini Plan","Columbia","65203",2026-02-10,1
+1268,"Single Game","Hallsville","65255",2026-04-09,1
+1269,"Season","Boonville","65233",2024-10-13,1
+1270,"Single Game","Jefferson City","65109",2026-04-14,1
+1271,"Single Game","Moberly","65270",2026-03-22,1
+1272,"Single Game","Kansas City","64111",2026-04-05,1
+1273,"Mini Plan","Fayette","65248",2026-02-06,1
+1274,"Single Game","Columbia","65202",2021-03-02,0
+1275,"Mini Plan","Columbia","65201",2026-02-08,0
+1276,"Single Game","Columbia","65201",2026-04-22,1
+1277,"Single Game","Centralia","65240",2026-04-07,1
+1278,"Season","Columbia","65202",2024-05-08,1
+1279,"Mini Plan","Kansas City","64111",2020-02-16,1
+1280,"Single Game","Jefferson City","65109",2018-10-06,1
+1281,"Single Game","Columbia","65202",2026-03-22,0
+1282,"Single Game","Jefferson City","65109",2026-04-10,0
+1283,"Mini Plan","Boonville","65233",2022-08-15,1
+1284,"Single Game","Jefferson City","65101",2024-06-20,0
+1285,"Single Game","Boonville","65233",2026-04-06,1
+1286,"Single Game","Columbia","65201",2018-07-27,1
+1287,"Single Game","Fulton","65251",2021-11-30,1
+1288,"Mini Plan","Fulton","65251",2020-02-14,0
+1289,"Single Game","Fayette","65248",2024-06-28,1
+1290,"Single Game","Hallsville","65255",2026-04-23,1
+1291,"Single Game","Fulton","65251",2019-05-03,1
+1292,"Season","Kansas City","64111",2020-05-14,1
+1293,"Single Game","Jefferson City","65101",2026-03-27,1
+1294,"Single Game","Columbia","65202",2026-04-10,1
+1295,"Single Game","Fayette","65248",2026-04-22,1
+1296,"Season","Columbia","65203",2018-11-03,0
+1297,"Single Game","Moberly","65270",2026-04-11,1
+1298,"Single Game","Kansas City","64111",2026-04-11,0
+1299,"Mini Plan","Moberly","65270",2022-05-08,0
+1300,"Single Game","Hallsville","65255",2026-04-08,0
+1301,"Single Game","St. Louis","63110",2023-01-03,1
+1302,"Single Game","Hallsville","65255",2026-04-08,0
+1303,"Group","Columbia","65203",2020-08-15,1
+1304,"Single Game","Jefferson City","65109",2026-04-11,1
+1305,"Mini Plan","Hallsville","65255",2026-03-17,0
+1306,"Mini Plan","Moberly","65270",2020-08-29,1
+1307,"Single Game","Ashland","65010",2026-04-10,1
+1308,"Mini Plan","Boonville","65233",2026-03-24,1
+1309,"Mini Plan","St. Louis","63110",2026-02-06,1
+1310,"Single Game","Mexico","65265",2024-07-16,1
+1311,"Single Game","Fulton","65251",2019-07-02,0
+1312,"Season","Ashland","65010",2020-08-09,0
+1313,"Single Game","Mexico","65265",2026-04-23,0
+1314,"Single Game","Fulton","65251",2026-04-23,0
+1315,"Single Game","Mexico","65265",2024-07-08,0
+1316,"Single Game","Boonville","65233",2026-04-09,1
+1317,"Group","Boonville","65233",2019-12-13,0
+1318,"Single Game","Mexico","65265",2021-06-22,0
+1319,"Group","Fayette","65248",2019-02-28,0
+1320,"Mini Plan","Columbia","65202",2026-03-11,1
+1321,"Single Game","Fayette","65248",2026-04-09,0
+1322,"Single Game","Hallsville","65255",2026-04-22,1
+1323,"Single Game","Jefferson City","65109",2026-04-11,1
+1324,"Season","Kansas City","64111",2020-02-21,0
+1325,"Single Game","Columbia","65201",2026-03-29,1
+1326,"Single Game","Columbia","65202",2023-05-24,1
+1327,"Single Game","Jefferson City","65109",2025-06-27,1
+1328,"Single Game","Columbia","65202",2026-04-11,0
+1329,"Single Game","Columbia","65203",2026-04-04,0
+1330,"Single Game","Columbia","65203",2026-04-23,0
+1331,"Season","Columbia","65201",2021-05-09,1
+1332,"Single Game","Hallsville","65255",2026-04-09,0
+1333,"Mini Plan","Fayette","65248",2019-08-03,1
+1334,"Single Game","Columbia","65201",2026-04-09,0
+1335,"Season","Jefferson City","65109",2024-03-07,1
+1336,"Season","Fulton","65251",2022-11-26,0
+1337,"Single Game","Columbia","65201",2022-01-13,0
+1338,"Mini Plan","Columbia","65201",2022-06-02,1
+1339,"Single Game","Columbia","65203",2024-10-17,0
+1340,"Single Game","Fulton","65251",2025-08-07,1
+1341,"Single Game","Columbia","65202",2026-04-11,1
+1342,"Single Game","Columbia","65202",2024-08-21,1
+1343,"Mini Plan","Columbia","65203",2025-07-15,1
+1344,"Single Game","Fayette","65248",2024-08-17,0
+1345,"Single Game","Jefferson City","65109",2021-08-13,1
+1346,"Single Game","Columbia","65202",2026-04-11,1
+1347,"Single Game","Fayette","65248",2026-04-06,0
+1348,"Season","St. Louis","63110",2019-12-13,0
+1349,"Single Game","Columbia","65201",2023-09-28,1
+1350,"Single Game","Hallsville","65255",2023-03-12,1
+1351,"Single Game","Columbia","65203",2026-04-21,0
+1352,"Season","Columbia","65201",2025-01-31,1
+1353,"Single Game","Fayette","65248",2022-05-21,1
+1354,"Mini Plan","Mexico","65265",2018-06-16,0
+1355,"Single Game","Mexico","65265",2026-04-24,1
+1356,"Single Game","Ashland","65010",2019-04-25,1
+1357,"Single Game","Fayette","65248",2026-04-20,1
+1358,"Mini Plan","Mexico","65265",2022-06-09,0
+1359,"Single Game","Kansas City","64111",2023-09-06,0
+1360,"Single Game","Centralia","65240",2026-04-10,1
+1361,"Single Game","Ashland","65010",2026-04-10,0
+1362,"Single Game","Kansas City","64111",2018-06-16,1
+1363,"Single Game","Boonville","65233",2026-04-11,1
+1364,"Single Game","Mexico","65265",2026-04-23,1
+1365,"Single Game","Fulton","65251",2026-04-11,1
+1366,"Mini Plan","Centralia","65240",2023-10-11,1
+1367,"Mini Plan","Columbia","65202",2026-02-15,1
+1368,"Mini Plan","Columbia","65201",2026-02-18,1
+1369,"Single Game","Boonville","65233",2026-04-08,1
+1370,"Mini Plan","Columbia","65203",2025-08-03,1
+1371,"Season","Kansas City","64111",2019-01-05,1
+1372,"Single Game","Mexico","65265",2026-04-11,0
+1373,"Mini Plan","St. Louis","63110",2025-05-04,1
+1374,"Season","Moberly","65270",2020-12-16,0
+1375,"Single Game","Boonville","65233",2026-04-04,1
+1376,"Season","Columbia","65201",2025-04-13,0
+1377,"Season","Hallsville","65255",2025-10-13,1
+1378,"Season","Columbia","65203",2020-03-28,0
+1379,"Season","Columbia","65203",2022-01-11,0
+1380,"Single Game","Columbia","65201",2020-09-29,1
+1381,"Single Game","Fayette","65248",2026-04-08,1
+1382,"Season","Columbia","65203",2020-03-05,1
+1383,"Single Game","Hallsville","65255",2020-01-25,1
+1384,"Sponsor","Columbia","65201",2018-12-20,0
+1385,"Single Game","St. Louis","63110",2022-08-03,1
+1386,"Season","Jefferson City","65109",2021-01-15,1
+1387,"Single Game","Hallsville","65255",2021-05-11,1
+1388,"Season","Columbia","65203",2024-08-23,0
+1389,"Season","Columbia","65201",2025-09-09,1
+1390,"Mini Plan","Boonville","65233",2026-03-21,0
+1391,"Single Game","St. Louis","63110",2026-04-11,1
+1392,"Season","Moberly","65270",2021-02-19,1
+1393,"Single Game","Jefferson City","65109",2026-04-24,1
+1394,"Season","Columbia","65202",2020-01-02,1
+1395,"Single Game","St. Louis","63110",2022-11-07,1
+1396,"Group","Boonville","65233",2018-11-20,0
+1397,"Single Game","Ashland","65010",2026-04-08,1
+1398,"Single Game","Jefferson City","65101",2026-04-18,0
+1399,"Single Game","Columbia","65202",2026-04-11,0
+1400,"Single Game","Mexico","65265",2019-11-16,1
+1401,"Single Game","Columbia","65203",2026-04-08,1
+1402,"Single Game","Fayette","65248",2026-04-08,1
+1403,"Single Game","Hallsville","65255",2026-04-11,1
+1404,"Single Game","Hallsville","65255",2026-04-09,1
+1405,"Single Game","Hallsville","65255",2026-04-11,0
+1406,"Mini Plan","Kansas City","64111",2021-11-05,1
+1407,"Single Game","Boonville","65233",2026-04-23,0
+1408,"Single Game","Fulton","65251",2026-03-31,1
+1409,"Single Game","Jefferson City","65109",2026-04-09,1
+1410,"Single Game","Columbia","65203",2026-03-21,0
+1411,"Season","St. Louis","63110",2021-05-17,0
+1412,"Mini Plan","Columbia","65203",2022-02-17,0
+1413,"Single Game","Ashland","65010",2026-04-05,0
+1414,"Single Game","Kansas City","64111",2026-04-08,1
+1415,"Single Game","Boonville","65233",2026-04-05,1
+1416,"Single Game","Moberly","65270",2018-10-15,0
+1417,"Single Game","Kansas City","64111",2026-04-10,1
+1418,"Single Game","Centralia","65240",2026-04-07,1
+1419,"Single Game","Jefferson City","65109",2026-04-10,1
+1420,"Single Game","Jefferson City","65109",2026-04-13,1
+1421,"Single Game","Jefferson City","65109",2026-04-09,0
+1422,"Single Game","Kansas City","64111",2021-05-12,0
+1423,"Single Game","Centralia","65240",2026-04-06,1
+1424,"Single Game","Hallsville","65255",2026-04-08,1
+1425,"Group","Columbia","65201",2026-04-16,1
+1426,"Season","Fulton","65251",2020-10-12,1
+1427,"Single Game","Columbia","65202",2022-02-19,1
+1428,"Single Game","Centralia","65240",2019-03-21,0
+1429,"Sponsor","Fulton","65251",2025-06-05,1
+1430,"Single Game","Jefferson City","65109",2026-04-12,0
+1431,"Season","Mexico","65265",2022-09-14,0
+1432,"Season","Fayette","65248",2022-10-05,0
+1433,"Single Game","Columbia","65203",2024-07-04,0
+1434,"Single Game","Columbia","65201",2020-06-27,1
+1435,"Single Game","Columbia","65203",2024-03-25,0
+1436,"Single Game","Kansas City","64111",2026-04-10,1
+1437,"Single Game","Columbia","65203",2019-12-20,1
+1438,"Single Game","Centralia","65240",2026-04-20,0
+1439,"Single Game","Moberly","65270",2026-04-10,1
+1440,"Single Game","Jefferson City","65101",2018-07-15,0
+1441,"Single Game","Columbia","65201",2026-04-10,1
+1442,"Single Game","St. Louis","63110",2018-09-18,1
+1443,"Single Game","Columbia","65201",2018-04-29,1
+1444,"Single Game","St. Louis","63110",2026-04-04,0
+1445,"Season","Columbia","65201",2020-09-02,0
+1446,"Single Game","Jefferson City","65101",2026-04-10,1
+1447,"Single Game","Columbia","65203",2019-01-22,0
+1448,"Single Game","Mexico","65265",2026-04-10,1
+1449,"Single Game","Columbia","65203",2023-07-23,1
+1450,"Mini Plan","Jefferson City","65109",2021-04-14,1
+1451,"Single Game","Centralia","65240",2026-04-24,0
+1452,"Single Game","Jefferson City","65101",2026-04-09,1
+1453,"Single Game","Boonville","65233",2026-04-09,1
+1454,"Single Game","St. Louis","63110",2026-04-11,1
+1455,"Single Game","Hallsville","65255",2026-04-07,0
+1456,"Single Game","St. Louis","63110",2026-04-10,0
+1457,"Season","Ashland","65010",2019-05-09,0
+1458,"Single Game","Fulton","65251",2026-04-08,1
+1459,"Season","Jefferson City","65109",2019-10-21,1
+1460,"Single Game","Centralia","65240",2026-04-21,0
+1461,"Single Game","Boonville","65233",2026-04-04,1
+1462,"Season","Columbia","65201",2024-01-03,1
+1463,"Single Game","Boonville","65233",2022-03-29,1
+1464,"Season","Mexico","65265",2021-10-08,0
+1465,"Single Game","Kansas City","64111",2024-04-25,1
+1466,"Single Game","Columbia","65203",2018-12-24,1
+1467,"Single Game","Columbia","65202",2024-06-16,0
+1468,"Single Game","Boonville","65233",2026-04-21,1
+1469,"Single Game","Columbia","65202",2026-04-24,0
+1470,"Single Game","Fayette","65248",2024-05-24,1
+1471,"Season","Jefferson City","65109",2020-08-07,1
+1472,"Single Game","Ashland","65010",2026-04-09,1
+1473,"Single Game","Centralia","65240",2019-12-08,1
+1474,"Single Game","Columbia","65202",2026-04-23,0
+1475,"Season","Mexico","65265",2020-04-16,1
+1476,"Season","Centralia","65240",2020-06-18,0
+1477,"Single Game","Jefferson City","65101",2026-04-21,1
+1478,"Single Game","Fayette","65248",2024-01-09,0
+1479,"Season","Fulton","65251",2021-12-10,0
+1480,"Single Game","Centralia","65240",2023-07-23,1
+1481,"Single Game","Jefferson City","65109",2026-04-08,0
+1482,"Single Game","Columbia","65203",2022-09-09,1
+1483,"Single Game","Columbia","65203",2020-11-21,1
+1484,"Single Game","Columbia","65202",2026-04-14,1
+1485,"Single Game","Fulton","65251",2026-03-30,1
+1486,"Single Game","Boonville","65233",2020-07-08,1
+1487,"Single Game","Columbia","65203",2026-04-06,0
+1488,"Mini Plan","Mexico","65265",2026-02-03,1
+1489,"Season","Boonville","65233",2021-12-27,0
+1490,"Single Game","Jefferson City","65109",2024-01-16,1
+1491,"Single Game","Moberly","65270",2026-04-10,0
+1492,"Single Game","Columbia","65203",2026-04-24,0
+1493,"Single Game","Fayette","65248",2026-04-10,0
+1494,"Season","Columbia","65203",2025-04-26,0
+1495,"Single Game","Columbia","65201",2026-04-10,1
+1496,"Single Game","Centralia","65240",2021-08-02,1
+1497,"Single Game","Columbia","65203",2020-11-12,0
+1498,"Single Game","Fayette","65248",2026-04-21,1
+1499,"Single Game","Ashland","65010",2026-04-10,0
+1500,"Single Game","Boonville","65233",2026-04-22,1
+1501,"Single Game","Fayette","65248",2026-04-06,1
+1502,"Single Game","Columbia","65201",2023-08-23,1
+1503,"Single Game","Jefferson City","65101",2026-04-17,1
+1504,"Single Game","Columbia","65203",2023-02-06,1
+1505,"Single Game","Columbia","65203",2026-04-22,0
+1506,"Single Game","Fayette","65248",2026-04-09,0
+1507,"Single Game","Centralia","65240",2021-07-10,1
+1508,"Single Game","Centralia","65240",2026-04-09,1
+1509,"Mini Plan","Jefferson City","65101",2019-10-23,0
+1510,"Season","Centralia","65240",2022-07-25,0
+1511,"Single Game","Jefferson City","65109",2026-04-11,0
+1512,"Single Game","Jefferson City","65109",2026-04-22,1
+1513,"Season","Jefferson City","65101",2025-10-03,0
+1514,"Single Game","Columbia","65201",2026-04-23,1
+1515,"Season","Centralia","65240",2021-03-22,1
+1516,"Single Game","Ashland","65010",2026-04-22,0
+1517,"Single Game","Jefferson City","65101",2026-04-08,1
+1518,"Season","Boonville","65233",2020-08-08,1
+1519,"Single Game","Columbia","65202",2026-04-21,1
+1520,"Single Game","Jefferson City","65109",2026-04-14,1
+1521,"Single Game","Columbia","65201",2024-10-07,1
+1522,"Mini Plan","Fayette","65248",2023-10-06,1
+1523,"Season","Columbia","65203",2022-02-02,0
+1524,"Mini Plan","Kansas City","64111",2026-02-10,1
+1525,"Mini Plan","Columbia","65201",2026-02-24,1
+1526,"Single Game","Jefferson City","65101",2026-04-23,1
+1527,"Season","Boonville","65233",2023-02-28,0
+1528,"Season","Centralia","65240",2024-04-02,0
+1529,"Single Game","Boonville","65233",2026-04-06,0
+1530,"Single Game","Centralia","65240",2026-04-10,1
+1531,"Single Game","Fayette","65248",2023-10-22,1
+1532,"Single Game","Mexico","65265",2020-04-18,0
+1533,"Single Game","Columbia","65202",2022-04-19,1
+1534,"Single Game","Columbia","65203",2026-04-06,1
+1535,"Single Game","Fayette","65248",2026-04-09,0
+1536,"Mini Plan","Moberly","65270",2026-03-17,1
+1537,"Single Game","Boonville","65233",2025-06-08,0
+1538,"Single Game","Boonville","65233",2026-04-09,1
+1539,"Single Game","Kansas City","64111",2026-04-10,1
+1540,"Single Game","Centralia","65240",2026-04-05,1
+1541,"Single Game","Columbia","65203",2019-02-08,0
+1542,"Single Game","Jefferson City","65101",2026-04-08,0
+1543,"Single Game","Hallsville","65255",2026-04-04,1
+1544,"Single Game","Columbia","65201",2026-03-27,0
+1545,"Single Game","Fulton","65251",2026-04-02,1
+1546,"Single Game","Ashland","65010",2026-04-09,1
+1547,"Single Game","Columbia","65203",2026-03-31,0
+1548,"Single Game","Mexico","65265",2023-12-26,0
+1549,"Single Game","Columbia","65202",2019-02-10,1
+1550,"Single Game","Columbia","65203",2024-11-24,1
+1551,"Single Game","Kansas City","64111",2026-04-09,1
+1552,"Single Game","Kansas City","64111",2026-04-20,0
+1553,"Single Game","Hallsville","65255",2026-04-07,1
+1554,"Single Game","Centralia","65240",2026-04-23,0
+1555,"Single Game","Moberly","65270",2021-09-26,0
+1556,"Mini Plan","Columbia","65203",2026-03-05,0
+1557,"Single Game","Mexico","65265",2026-04-09,1
+1558,"Single Game","Kansas City","64111",2026-04-06,1
+1559,"Single Game","Fayette","65248",2026-04-10,1
+1560,"Single Game","Hallsville","65255",2026-04-17,0
+1561,"Mini Plan","Hallsville","65255",2026-03-09,0
+1562,"Single Game","Hallsville","65255",2026-04-09,1
+1563,"Single Game","St. Louis","63110",2026-04-10,1
+1564,"Single Game","Centralia","65240",2026-04-09,1
+1565,"Single Game","Boonville","65233",2026-04-04,0
+1566,"Single Game","St. Louis","63110",2026-04-09,0
+1567,"Single Game","Moberly","65270",2019-06-30,1
+1568,"Season","Boonville","65233",2025-04-20,0
+1569,"Single Game","St. Louis","63110",2026-04-08,1
+1570,"Single Game","Columbia","65203",2026-04-11,1
+1571,"Season","Columbia","65203",2022-07-31,1
+1572,"Group","Fayette","65248",2022-08-06,1
+1573,"Single Game","Mexico","65265",2019-10-13,1
+1574,"Season","Centralia","65240",2021-01-25,1
+1575,"Single Game","Columbia","65201",2026-04-22,1
+1576,"Single Game","Columbia","65203",2018-12-17,1
+1577,"Single Game","Mexico","65265",2026-04-10,1
+1578,"Single Game","Moberly","65270",2026-04-17,0
+1579,"Single Game","Hallsville","65255",2026-03-25,1
+1580,"Single Game","Ashland","65010",2026-04-18,1
+1581,"Single Game","Columbia","65202",2026-03-28,0
+1582,"Single Game","Jefferson City","65109",2026-03-22,1
+1583,"Single Game","Jefferson City","65109",2026-04-07,1
+1584,"Single Game","Fulton","65251",2026-04-06,0
+1585,"Single Game","St. Louis","63110",2026-04-11,0
+1586,"Single Game","St. Louis","63110",2026-04-06,0
+1587,"Single Game","Mexico","65265",2026-04-02,1
+1588,"Single Game","Columbia","65203",2026-04-22,0
+1589,"Single Game","Jefferson City","65101",2023-11-01,0
+1590,"Season","St. Louis","63110",2018-10-17,1
+1591,"Season","Fulton","65251",2018-12-21,1
+1592,"Single Game","Ashland","65010",2026-04-07,1
+1593,"Single Game","St. Louis","63110",2026-04-03,0
+1594,"Single Game","Jefferson City","65101",2026-04-05,0
+1595,"Single Game","Moberly","65270",2026-04-11,1
+1596,"Single Game","Ashland","65010",2022-04-01,1
+1597,"Season","Jefferson City","65109",2025-01-28,1
+1598,"Mini Plan","Ashland","65010",2026-03-20,0
+1599,"Single Game","Boonville","65233",2026-04-05,0
+1600,"Mini Plan","Fulton","65251",2026-02-09,1
+1601,"Mini Plan","Columbia","65203",2026-03-13,1
+1602,"Single Game","Ashland","65010",2019-01-20,1
+1603,"Season","St. Louis","63110",2022-10-11,1
+1604,"Single Game","Columbia","65201",2025-07-29,0
+1605,"Single Game","Centralia","65240",2019-04-09,1
+1606,"Single Game","Ashland","65010",2022-02-10,1
+1607,"Single Game","Centralia","65240",2026-04-12,1
+1608,"Mini Plan","Hallsville","65255",2026-02-27,0
+1609,"Season","Centralia","65240",2023-12-02,1
+1610,"Single Game","Columbia","65201",2026-04-19,0
+1611,"Single Game","Columbia","65203",2026-04-06,0
+1612,"Single Game","Fayette","65248",2021-11-19,0
+1613,"Single Game","Columbia","65203",2026-04-10,0
+1614,"Single Game","Fayette","65248",2019-03-01,1
+1615,"Single Game","Moberly","65270",2026-04-17,0
+1616,"Season","Fulton","65251",2023-01-09,0
+1617,"Single Game","Mexico","65265",2026-04-09,0
+1618,"Season","Mexico","65265",2023-06-07,0
+1619,"Single Game","Fayette","65248",2026-04-11,1
+1620,"Single Game","Columbia","65201",2026-04-11,0
+1621,"Mini Plan","Boonville","65233",2019-03-18,1
+1622,"Single Game","Kansas City","64111",2026-04-06,0
+1623,"Single Game","St. Louis","63110",2026-04-20,1
+1624,"Season","Columbia","65203",2025-01-22,1
+1625,"Single Game","Centralia","65240",2026-04-23,1
+1626,"Single Game","Mexico","65265",2025-11-27,1
+1627,"Single Game","Kansas City","64111",2026-04-23,1
+1628,"Single Game","Columbia","65201",2018-10-24,0
+1629,"Season","Centralia","65240",2020-11-09,1
+1630,"Group","Jefferson City","65109",2019-03-08,1
+1631,"Single Game","Mexico","65265",2026-04-10,1
+1632,"Single Game","Mexico","65265",2026-04-11,0
+1633,"Single Game","Jefferson City","65109",2026-04-11,1
+1634,"Single Game","Columbia","65203",2022-05-20,0
+1635,"Single Game","Columbia","65201",2026-04-08,0
+1636,"Season","St. Louis","63110",2024-05-22,1
+1637,"Single Game","Centralia","65240",2026-04-20,0
+1638,"Single Game","Columbia","65201",2025-04-10,0
+1639,"Sponsor","St. Louis","63110",2023-12-29,1
+1640,"Single Game","St. Louis","63110",2026-04-07,1
+1641,"Season","Kansas City","64111",2018-09-05,1
+1642,"Single Game","Columbia","65202",2021-04-29,1
+1643,"Single Game","Moberly","65270",2026-04-07,1
+1644,"Season","Columbia","65203",2024-06-29,1
+1645,"Single Game","Fulton","65251",2026-04-24,0
+1646,"Season","Columbia","65201",2018-05-25,0
+1647,"Season","Fulton","65251",2021-03-23,0
+1648,"Single Game","Moberly","65270",2026-04-07,0
+1649,"Single Game","Fayette","65248",2021-06-05,1
+1650,"Season","St. Louis","63110",2020-03-02,1
+1651,"Single Game","Boonville","65233",2026-03-26,1
+1652,"Season","Jefferson City","65109",2023-12-15,1
+1653,"Mini Plan","Columbia","65203",2024-04-18,1
+1654,"Season","Columbia","65201",2025-07-31,1
+1655,"Mini Plan","Jefferson City","65101",2022-09-18,1
+1656,"Single Game","Columbia","65201",2026-03-28,1
+1657,"Single Game","Columbia","65202",2026-04-15,0
+1658,"Single Game","Ashland","65010",2020-02-09,1
+1659,"Season","St. Louis","63110",2025-07-25,1
+1660,"Single Game","Fulton","65251",2026-04-09,0
+1661,"Single Game","Jefferson City","65109",2026-04-23,0
+1662,"Season","Columbia","65203",2025-01-15,1
+1663,"Season","Columbia","65202",2020-02-18,0
+1664,"Single Game","Mexico","65265",2019-08-29,1
+1665,"Single Game","Jefferson City","65109",2024-01-18,0
+1666,"Single Game","Columbia","65201",2023-08-10,0
+1667,"Single Game","Columbia","65202",2026-04-09,0
+1668,"Season","Columbia","65203",2023-06-08,0
+1669,"Single Game","Fulton","65251",2026-04-09,0
+1670,"Single Game","Columbia","65201",2026-03-31,0
+1671,"Single Game","Hallsville","65255",2026-04-10,0
+1672,"Season","Centralia","65240",2022-09-04,0
+1673,"Single Game","Columbia","65203",2026-04-18,0
+1674,"Season","St. Louis","63110",2024-09-02,1
+1675,"Single Game","Jefferson City","65101",2026-04-21,0
+1676,"Single Game","Columbia","65203",2026-04-10,1
+1677,"Single Game","Jefferson City","65109",2022-02-27,1
+1678,"Single Game","Centralia","65240",2026-04-10,0
+1679,"Single Game","Fulton","65251",2018-06-29,0
+1680,"Single Game","Columbia","65201",2026-04-07,1
+1681,"Single Game","Jefferson City","65109",2026-04-09,1
+1682,"Single Game","Ashland","65010",2026-04-11,0
+1683,"Single Game","Columbia","65203",2026-04-02,0
+1684,"Single Game","Mexico","65265",2026-04-08,0
+1685,"Season","Mexico","65265",2025-02-02,1
+1686,"Single Game","Hallsville","65255",2026-04-10,0
+1687,"Single Game","Centralia","65240",2026-04-10,1
+1688,"Single Game","Columbia","65203",2026-04-05,0
+1689,"Season","Jefferson City","65109",2018-07-30,1
+1690,"Single Game","Mexico","65265",2026-04-04,0
+1691,"Mini Plan","Moberly","65270",2019-07-19,0
+1692,"Single Game","Columbia","65203",2021-06-22,0
+1693,"Season","Kansas City","64111",2020-06-09,1
+1694,"Mini Plan","Columbia","65201",2020-12-11,1
+1695,"Single Game","Jefferson City","65109",2026-03-26,1
+1696,"Single Game","Moberly","65270",2021-06-24,1
+1697,"Season","Jefferson City","65109",2022-03-16,1
+1698,"Single Game","Columbia","65201",2026-04-24,0
+1699,"Single Game","Columbia","65203",2025-07-22,1
+1700,"Mini Plan","Columbia","65201",2026-02-17,1
+1701,"Mini Plan","Columbia","65201",2021-02-25,1
+1702,"Single Game","Columbia","65203",2019-02-20,0
+1703,"Single Game","Moberly","65270",2026-04-09,1
+1704,"Single Game","St. Louis","63110",2026-04-09,1
+1705,"Single Game","Columbia","65203",2026-04-16,1
+1706,"Single Game","Columbia","65201",2026-04-22,1
+1707,"Season","St. Louis","63110",2021-08-22,1
+1708,"Single Game","Hallsville","65255",2026-04-21,1
+1709,"Single Game","Kansas City","64111",2020-10-11,0
+1710,"Season","St. Louis","63110",2022-09-11,1
+1711,"Single Game","Kansas City","64111",2026-04-18,1
+1712,"Single Game","Columbia","65201",2021-10-30,0
+1713,"Mini Plan","Columbia","65201",2026-02-21,1
+1714,"Mini Plan","Ashland","65010",2026-03-26,0
+1715,"Mini Plan","Fayette","65248",2022-06-12,0
+1716,"Single Game","Columbia","65202",2026-04-06,1
+1717,"Mini Plan","Kansas City","64111",2018-11-16,0
+1718,"Single Game","Columbia","65201",2026-04-23,1
+1719,"Single Game","Jefferson City","65101",2026-04-10,0
+1720,"Single Game","Ashland","65010",2022-06-05,1
+1721,"Sponsor","Moberly","65270",2021-09-09,1
+1722,"Single Game","Fayette","65248",2018-09-14,1
+1723,"Single Game","Boonville","65233",2021-11-07,0
+1724,"Season","Columbia","65202",2019-11-18,0
+1725,"Season","Columbia","65202",2024-07-24,0
+1726,"Season","Columbia","65203",2019-02-20,1
+1727,"Single Game","Columbia","65202",2026-04-20,1
+1728,"Single Game","Kansas City","64111",2026-04-20,1
+1729,"Single Game","Jefferson City","65109",2026-04-10,1
+1730,"Season","Columbia","65203",2022-06-13,1
+1731,"Single Game","Fulton","65251",2026-04-21,1
+1732,"Single Game","Jefferson City","65101",2026-04-11,1
+1733,"Single Game","Moberly","65270",2020-08-09,1
+1734,"Mini Plan","Kansas City","64111",2026-03-14,0
+1735,"Mini Plan","Mexico","65265",2025-04-25,0
+1736,"Mini Plan","Columbia","65203",2023-09-06,0
+1737,"Season","Ashland","65010",2022-01-14,0
+1738,"Single Game","Columbia","65202",2026-04-11,1
+1739,"Single Game","St. Louis","63110",2019-04-29,0
+1740,"Single Game","Mexico","65265",2026-04-14,1
+1741,"Single Game","Moberly","65270",2026-04-22,1
+1742,"Season","Columbia","65203",2024-03-17,1
+1743,"Single Game","Columbia","65201",2026-04-22,0
+1744,"Single Game","St. Louis","63110",2026-04-18,1
+1745,"Single Game","Boonville","65233",2019-08-25,1
+1746,"Single Game","Columbia","65203",2026-04-10,1
+1747,"Single Game","St. Louis","63110",2026-04-11,0
+1748,"Season","Columbia","65201",2023-01-21,1
+1749,"Single Game","Columbia","65203",2026-04-11,0
+1750,"Single Game","Jefferson City","65109",2026-04-02,1
+1751,"Single Game","Boonville","65233",2026-04-10,1
+1752,"Single Game","Fulton","65251",2026-04-09,1
+1753,"Single Game","Moberly","65270",2026-04-16,0
+1754,"Single Game","Centralia","65240",2026-04-09,1
+1755,"Group","Centralia","65240",2026-07-05,1
+1756,"Season","Fayette","65248",2023-12-23,1
+1757,"Single Game","Columbia","65203",2025-04-09,1
+1758,"Group","Mexico","65265",2024-02-25,1
+1759,"Single Game","Columbia","65201",2024-06-12,1
+1760,"Single Game","Columbia","65203",2022-06-14,0
+1761,"Single Game","St. Louis","63110",2019-09-29,0
+1762,"Single Game","Ashland","65010",2026-04-06,0
+1763,"Single Game","Columbia","65202",2026-04-10,1
+1764,"Single Game","Kansas City","64111",2022-12-11,0
+1765,"Single Game","Columbia","65203",2026-04-01,1
+1766,"Single Game","Columbia","65203",2026-04-21,1
+1767,"Single Game","Columbia","65201",2023-04-05,0
+1768,"Single Game","Columbia","65202",2018-07-03,0
+1769,"Single Game","Kansas City","64111",2026-04-20,1
+1770,"Single Game","Columbia","65202",2026-04-19,0
+1771,"Single Game","Columbia","65203",2026-04-09,1
+1772,"Single Game","Fayette","65248",2025-01-13,1
+1773,"Single Game","St. Louis","63110",2021-04-06,1
+1774,"Single Game","Columbia","65203",2026-04-09,0
+1775,"Single Game","Jefferson City","65101",2026-04-19,1
+1776,"Group","Moberly","65270",2026-03-26,0
+1777,"Mini Plan","Kansas City","64111",2026-02-14,1
+1778,"Single Game","Jefferson City","65101",2026-04-09,1
+1779,"Single Game","Boonville","65233",2026-04-23,1
+1780,"Single Game","Hallsville","65255",2026-04-23,0
+1781,"Single Game","Mexico","65265",2026-04-24,0
+1782,"Mini Plan","Fulton","65251",2026-03-09,1
+1783,"Single Game","Centralia","65240",2026-04-07,1
+1784,"Single Game","St. Louis","63110",2026-04-23,0
+1785,"Single Game","Fayette","65248",2026-04-22,1
+1786,"Single Game","Fayette","65248",2026-04-08,1
+1787,"Single Game","Kansas City","64111",2026-04-22,0
+1788,"Single Game","Ashland","65010",2023-06-20,0
+1789,"Single Game","Centralia","65240",2026-04-11,1
+1790,"Season","Ashland","65010",2025-04-08,0
+1791,"Single Game","Boonville","65233",2020-10-11,1
+1792,"Mini Plan","Kansas City","64111",2021-12-28,0
+1793,"Single Game","St. Louis","63110",2026-04-23,1
+1794,"Single Game","Fulton","65251",2026-04-22,1
+1795,"Single Game","Columbia","65203",2026-04-09,0
+1796,"Mini Plan","Jefferson City","65109",2026-02-08,1
+1797,"Single Game","Columbia","65203",2021-12-02,1
+1798,"Group","Columbia","65202",2025-10-08,0
+1799,"Season","Fayette","65248",2023-10-26,1
+1800,"Single Game","Columbia","65203",2026-04-09,1
+1801,"Single Game","Columbia","65201",2026-04-07,1
+1802,"Single Game","Columbia","65201",2026-04-10,1
+1803,"Single Game","Columbia","65202",2025-02-20,1
+1804,"Single Game","Jefferson City","65101",2022-10-04,0
+1805,"Season","Mexico","65265",2021-12-21,1
+1806,"Season","Columbia","65201",2020-08-01,1
+1807,"Single Game","Mexico","65265",2026-04-08,1
+1808,"Single Game","Columbia","65203",2026-04-07,1
+1809,"Mini Plan","Mexico","65265",2023-09-24,0
+1810,"Single Game","Mexico","65265",2021-06-14,1
+1811,"Single Game","Columbia","65201",2023-05-22,0
+1812,"Single Game","Boonville","65233",2020-11-09,0
+1813,"Mini Plan","Columbia","65203",2026-02-02,1
+1814,"Single Game","Columbia","65203",2026-04-17,1
+1815,"Single Game","Mexico","65265",2021-04-16,1
+1816,"Single Game","Fulton","65251",2026-04-11,1
+1817,"Single Game","Columbia","65203",2026-03-17,0
+1818,"Single Game","Columbia","65203",2026-04-06,1
+1819,"Single Game","Moberly","65270",2026-04-07,1
+1820,"Season","Columbia","65201",2022-02-26,0
+1821,"Single Game","Columbia","65203",2026-04-23,1
+1822,"Single Game","Hallsville","65255",2026-04-10,1
+1823,"Single Game","Fulton","65251",2022-12-29,1
+1824,"Mini Plan","Fayette","65248",2023-12-11,0
+1825,"Single Game","Columbia","65202",2026-04-22,1
+1826,"Mini Plan","Columbia","65201",2026-03-09,0
+1827,"Single Game","Fulton","65251",2026-04-09,1
+1828,"Season","Moberly","65270",2020-09-11,1
+1829,"Single Game","Jefferson City","65109",2019-01-01,1
+1830,"Mini Plan","Jefferson City","65109",2023-12-06,0
+1831,"Single Game","Columbia","65201",2026-04-10,1
+1832,"Mini Plan","Boonville","65233",2024-05-11,0
+1833,"Single Game","Moberly","65270",2019-03-07,0
+1834,"Single Game","Fayette","65248",2022-01-31,0
+1835,"Single Game","Ashland","65010",2026-04-10,1
+1836,"Group","Moberly","65270",2026-06-17,1
+1837,"Season","Moberly","65270",2024-12-30,1
+1838,"Single Game","Fulton","65251",2025-03-19,1
+1839,"Group","Columbia","65201",2023-12-08,0
+1840,"Mini Plan","Columbia","65201",2026-03-23,1
+1841,"Single Game","Moberly","65270",2020-10-04,1
+1842,"Single Game","Boonville","65233",2019-08-02,1
+1843,"Single Game","Boonville","65233",2018-08-18,0
+1844,"Single Game","Moberly","65270",2020-05-27,1
+1845,"Single Game","Jefferson City","65101",2026-04-10,0
+1846,"Single Game","Fulton","65251",2025-08-16,0
+1847,"Single Game","Moberly","65270",2025-10-11,0
+1848,"Mini Plan","Hallsville","65255",2026-02-11,1
+1849,"Single Game","Columbia","65203",2026-04-08,1
+1850,"Season","Mexico","65265",2019-05-08,0
+1851,"Single Game","Centralia","65240",2026-04-19,0
+1852,"Single Game","Boonville","65233",2026-04-05,0
+1853,"Single Game","Fulton","65251",2026-04-08,0
+1854,"Single Game","Hallsville","65255",2026-04-17,1
+1855,"Single Game","Centralia","65240",2019-06-25,0
+1856,"Mini Plan","Columbia","65203",2018-06-01,0
+1857,"Mini Plan","Columbia","65203",2026-02-18,1
+1858,"Season","St. Louis","63110",2020-06-08,1
+1859,"Group","Mexico","65265",2026-04-06,1
+1860,"Single Game","Hallsville","65255",2023-07-28,1
+1861,"Single Game","Moberly","65270",2026-04-06,1
+1862,"Group","Boonville","65233",2026-05-17,0
+1863,"Single Game","Columbia","65201",2026-04-18,0
+1864,"Single Game","Jefferson City","65101",2024-04-11,1
+1865,"Season","Columbia","65203",2019-02-09,0
+1866,"Single Game","Jefferson City","65101",2018-08-28,1
+1867,"Single Game","Boonville","65233",2026-04-11,1
+1868,"Single Game","Jefferson City","65109",2026-04-22,1
+1869,"Single Game","Columbia","65201",2026-04-12,1
+1870,"Single Game","Hallsville","65255",2026-04-10,0
+1871,"Single Game","Columbia","65203",2026-04-23,1
+1872,"Sponsor","Columbia","65203",2022-03-18,0
+1873,"Single Game","St. Louis","63110",2026-04-05,1
+1874,"Single Game","Kansas City","64111",2026-04-08,1
+1875,"Single Game","Jefferson City","65109",2026-04-23,1
+1876,"Single Game","St. Louis","63110",2025-12-04,1
+1877,"Single Game","Columbia","65203",2026-04-08,0
+1878,"Mini Plan","Columbia","65201",2022-08-21,1
+1879,"Single Game","Columbia","65203",2026-03-30,1
+1880,"Single Game","Fulton","65251",2022-10-06,1
+1881,"Season","Columbia","65203",2023-01-02,0
+1882,"Single Game","Columbia","65201",2023-10-16,0
+1883,"Single Game","Fulton","65251",2026-04-21,1
+1884,"Single Game","Centralia","65240",2026-04-12,1
+1885,"Single Game","Ashland","65010",2026-04-10,0
+1886,"Single Game","Hallsville","65255",2023-03-14,0
+1887,"Single Game","Hallsville","65255",2023-06-08,1
+1888,"Single Game","Mexico","65265",2025-10-09,0
+1889,"Season","St. Louis","63110",2023-08-31,1
+1890,"Single Game","Kansas City","64111",2026-04-09,1
+1891,"Single Game","Boonville","65233",2026-04-06,0
+1892,"Mini Plan","Kansas City","64111",2018-12-15,0
+1893,"Group","Jefferson City","65101",2021-07-06,0
+1894,"Season","Boonville","65233",2021-05-30,0
+1895,"Season","Moberly","65270",2019-03-14,1
+1896,"Single Game","Columbia","65203",2026-04-09,1
+1897,"Single Game","Fayette","65248",2024-07-18,1
+1898,"Single Game","Jefferson City","65101",2026-04-08,0
+1899,"Single Game","Jefferson City","65109",2025-08-17,1
+1900,"Single Game","Boonville","65233",2026-04-16,0
+1901,"Single Game","Moberly","65270",2026-04-10,1
+1902,"Single Game","Columbia","65203",2026-03-30,0
+1903,"Single Game","Jefferson City","65109",2025-08-06,1
+1904,"Single Game","Mexico","65265",2026-04-19,1
+1905,"Season","Columbia","65202",2021-10-07,0
+1906,"Season","Fayette","65248",2018-04-07,0
+1907,"Single Game","Jefferson City","65101",2026-04-09,1
+1908,"Season","Mexico","65265",2020-07-08,1
+1909,"Single Game","Ashland","65010",2025-02-09,1
+1910,"Season","Fulton","65251",2023-06-08,0
+1911,"Single Game","Jefferson City","65109",2026-03-30,1
+1912,"Single Game","Ashland","65010",2026-04-20,1
+1913,"Single Game","St. Louis","63110",2026-04-20,1
+1914,"Group","Columbia","65202",2026-04-25,0
+1915,"Single Game","Centralia","65240",2026-04-09,1
+1916,"Single Game","Hallsville","65255",2022-08-12,1
+1917,"Mini Plan","Jefferson City","65101",2026-03-09,1
+1918,"Group","Mexico","65265",2026-04-07,1
+1919,"Single Game","Kansas City","64111",2026-04-05,1
+1920,"Single Game","Centralia","65240",2019-11-17,1
+1921,"Single Game","Jefferson City","65109",2026-03-31,1
+1922,"Single Game","Kansas City","64111",2026-04-04,1
+1923,"Single Game","Jefferson City","65101",2021-05-18,0
+1924,"Single Game","Jefferson City","65101",2026-04-10,1
+1925,"Single Game","Ashland","65010",2026-04-23,1
+1926,"Season","Fayette","65248",2025-05-02,1
+1927,"Single Game","Hallsville","65255",2026-04-08,1
+1928,"Mini Plan","Columbia","65201",2025-10-20,0
+1929,"Season","St. Louis","63110",2022-02-07,1
+1930,"Mini Plan","Centralia","65240",2026-04-01,0
+1931,"Single Game","Fulton","65251",2020-08-11,1
+1932,"Single Game","Boonville","65233",2026-03-27,0
+1933,"Mini Plan","St. Louis","63110",2019-07-28,1
+1934,"Single Game","Boonville","65233",2025-07-01,0
+1935,"Season","Columbia","65203",2019-01-19,1
+1936,"Single Game","Jefferson City","65109",2026-04-19,0
+1937,"Single Game","Jefferson City","65109",2020-03-18,1
+1938,"Season","Columbia","65202",2022-12-05,1
+1939,"Single Game","Fulton","65251",2026-04-06,1
+1940,"Single Game","Ashland","65010",2026-04-10,1
+1941,"Single Game","Columbia","65201",2026-04-21,1
+1942,"Single Game","Columbia","65202",2018-09-15,1
+1943,"Mini Plan","Jefferson City","65101",2026-02-23,1
+1944,"Season","Kansas City","64111",2025-05-20,1
+1945,"Season","Columbia","65201",2021-06-12,1
+1946,"Single Game","Jefferson City","65101",2023-01-17,1
+1947,"Single Game","Fayette","65248",2020-02-26,1
+1948,"Single Game","Ashland","65010",2026-04-20,1
+1949,"Single Game","Columbia","65201",2026-04-22,0
+1950,"Season","Fayette","65248",2025-07-01,1
+1951,"Season","Fulton","65251",2025-07-28,0
+1952,"Single Game","Mexico","65265",2019-10-04,1
+1953,"Single Game","Columbia","65203",2019-07-12,1
+1954,"Single Game","Columbia","65203",2026-03-17,0
+1955,"Group","Hallsville","65255",2022-07-24,0
+1956,"Mini Plan","Centralia","65240",2018-06-22,0
+1957,"Single Game","Jefferson City","65109",2026-04-10,1
+1958,"Single Game","Columbia","65203",2026-04-21,1
+1959,"Single Game","Jefferson City","65109",2026-04-01,0
+1960,"Single Game","Moberly","65270",2026-04-04,0
+1961,"Single Game","Mexico","65265",2022-09-11,1
+1962,"Single Game","Fulton","65251",2026-04-11,1
+1963,"Single Game","Ashland","65010",2020-04-24,1
+1964,"Single Game","Columbia","65201",2026-04-10,0
+1965,"Single Game","Boonville","65233",2020-11-12,0
+1966,"Single Game","Columbia","65201",2026-04-01,1
+1967,"Group","Moberly","65270",2020-12-27,0
+1968,"Single Game","Columbia","65203",2020-04-15,1
+1969,"Season","Boonville","65233",2020-07-27,1
+1970,"Mini Plan","Kansas City","64111",2026-02-20,1
+1971,"Season","Fulton","65251",2021-01-04,1
+1972,"Single Game","Jefferson City","65109",2026-04-09,1
+1973,"Single Game","Columbia","65203",2025-09-13,1
+1974,"Mini Plan","Columbia","65202",2025-02-21,0
+1975,"Single Game","Columbia","65201",2026-03-28,0
+1976,"Single Game","Boonville","65233",2021-10-16,1
+1977,"Single Game","Columbia","65201",2020-12-01,0
+1978,"Single Game","Columbia","65201",2026-04-10,0
+1979,"Single Game","Columbia","65202",2021-12-24,1
+1980,"Single Game","Boonville","65233",2018-07-13,1
+1981,"Single Game","Fulton","65251",2026-04-24,1
+1982,"Sponsor","Fayette","65248",2024-01-15,1
+1983,"Single Game","Jefferson City","65109",2026-04-10,1
+1984,"Single Game","Columbia","65203",2018-08-23,0
+1985,"Single Game","Moberly","65270",2026-04-09,1
+1986,"Single Game","Ashland","65010",2020-02-09,0
+1987,"Single Game","Columbia","65201",2026-04-10,1
+1988,"Group","Kansas City","64111",2026-04-17,1
+1989,"Mini Plan","Hallsville","65255",2023-01-25,1
+1990,"Single Game","Fayette","65248",2024-05-02,0
+1991,"Season","Jefferson City","65109",2019-01-28,1
+1992,"Single Game","St. Louis","63110",2023-10-08,0
+1993,"Single Game","St. Louis","63110",2026-04-08,1
+1994,"Mini Plan","Centralia","65240",2026-03-15,1
+1995,"Single Game","Ashland","65010",2022-11-01,1
+1996,"Single Game","St. Louis","63110",2026-04-16,1
+1997,"Single Game","Columbia","65201",2019-05-06,1
+1998,"Single Game","Columbia","65201",2026-04-23,1
+1999,"Single Game","Moberly","65270",2018-09-08,1
+2000,"Single Game","Columbia","65201",2026-04-05,1
+2001,"Single Game","Moberly","65270",2026-04-18,1
+2002,"Group","Columbia","65201",2026-06-09,0
+2003,"Single Game","Fulton","65251",2026-04-08,1
+2004,"Single Game","Boonville","65233",2026-03-27,1
+2005,"Mini Plan","Ashland","65010",2021-01-18,0
+2006,"Single Game","Columbia","65203",2022-10-30,1
+2007,"Single Game","Boonville","65233",2026-03-28,0
+2008,"Single Game","Jefferson City","65101",2026-04-10,0
+2009,"Single Game","Ashland","65010",2025-06-03,1
+2010,"Mini Plan","Columbia","65203",2026-03-25,1
+2011,"Single Game","Jefferson City","65101",2026-04-21,0
+2012,"Single Game","Centralia","65240",2023-05-10,0
+2013,"Single Game","Jefferson City","65109",2026-04-13,1
+2014,"Mini Plan","Columbia","65203",2026-02-07,1
+2015,"Single Game","Ashland","65010",2019-03-19,1
+2016,"Single Game","Ashland","65010",2026-04-10,0
+2017,"Single Game","Boonville","65233",2018-08-21,1
+2018,"Mini Plan","Columbia","65203",2026-02-09,0
+2019,"Single Game","Jefferson City","65109",2026-04-10,1
+2020,"Single Game","Columbia","65203",2026-04-06,0
+2021,"Mini Plan","Hallsville","65255",2026-02-13,0
+2022,"Single Game","Columbia","65201",2026-04-11,1
+2023,"Single Game","Columbia","65201",2026-04-22,1
+2024,"Mini Plan","Ashland","65010",2026-02-12,0
+2025,"Single Game","Columbia","65203",2026-04-09,1
+2026,"Single Game","Boonville","65233",2026-04-05,0
+2027,"Single Game","Kansas City","64111",2026-04-16,0
+2028,"Single Game","Centralia","65240",2026-03-29,1
+2029,"Single Game","Hallsville","65255",2021-04-22,0
+2030,"Single Game","Fulton","65251",2024-09-20,1
+2031,"Season","Columbia","65202",2019-10-27,0
+2032,"Single Game","Ashland","65010",2026-04-22,0
+2033,"Single Game","Columbia","65202",2026-04-04,1
+2034,"Single Game","Columbia","65201",2023-06-30,0
+2035,"Single Game","Jefferson City","65109",2026-03-27,1
+2036,"Single Game","Hallsville","65255",2024-12-30,0
+2037,"Mini Plan","Columbia","65201",2020-06-20,1
+2038,"Single Game","Jefferson City","65109",2022-09-01,1
+2039,"Season","Boonville","65233",2021-10-22,1
+2040,"Season","Columbia","65203",2018-08-29,0
+2041,"Mini Plan","Jefferson City","65109",2021-04-17,1
+2042,"Single Game","Mexico","65265",2026-04-08,1
+2043,"Single Game","Fulton","65251",2026-04-08,1
+2044,"Season","Boonville","65233",2023-01-23,0
+2045,"Single Game","Columbia","65201",2026-03-29,0
+2046,"Single Game","Moberly","65270",2026-04-11,1
+2047,"Single Game","Mexico","65265",2026-04-08,0
+2048,"Mini Plan","Fayette","65248",2024-11-16,0
+2049,"Single Game","Centralia","65240",2025-10-06,1
+2050,"Season","Columbia","65203",2022-01-03,1
+2051,"Single Game","Ashland","65010",2021-07-03,1
+2052,"Single Game","Hallsville","65255",2026-04-09,0
+2053,"Mini Plan","Hallsville","65255",2026-03-04,1
+2054,"Single Game","Jefferson City","65101",2026-04-09,0
+2055,"Sponsor","Columbia","65201",2020-02-23,0
+2056,"Single Game","Jefferson City","65109",2026-04-03,0
+2057,"Single Game","Kansas City","64111",2026-04-24,1
+2058,"Single Game","Jefferson City","65109",2019-05-13,0
+2059,"Season","Boonville","65233",2025-05-01,1
+2060,"Mini Plan","Centralia","65240",2026-02-15,1
+2061,"Sponsor","Columbia","65201",2022-01-17,0
+2062,"Season","Ashland","65010",2019-07-03,1
+2063,"Single Game","Jefferson City","65109",2026-04-10,0
+2064,"Single Game","Boonville","65233",2026-04-08,0
+2065,"Single Game","Fulton","65251",2026-04-10,0
+2066,"Single Game","Hallsville","65255",2026-04-19,1
+2067,"Single Game","Columbia","65201",2019-09-09,0
+2068,"Single Game","Kansas City","64111",2026-04-11,0
+2069,"Group","Fayette","65248",2026-03-12,1
+2070,"Mini Plan","St. Louis","63110",2023-02-08,0
+2071,"Mini Plan","Columbia","65201",2025-03-14,0
+2072,"Single Game","Ashland","65010",2026-04-09,1
+2073,"Single Game","Ashland","65010",2026-04-08,0
+2074,"Season","Ashland","65010",2025-03-24,1
+2075,"Single Game","Ashland","65010",2026-04-10,1
+2076,"Single Game","Fulton","65251",2020-12-15,1
+2077,"Season","Mexico","65265",2025-06-30,1
+2078,"Single Game","Columbia","65203",2026-04-05,1
+2079,"Single Game","Moberly","65270",2026-04-23,1
+2080,"Single Game","Ashland","65010",2024-12-08,1
+2081,"Season","Columbia","65202",2024-05-05,0
+2082,"Single Game","Columbia","65203",2019-06-30,1
+2083,"Single Game","Mexico","65265",2026-04-10,1
+2084,"Single Game","Centralia","65240",2026-04-01,1
+2085,"Single Game","Hallsville","65255",2020-09-15,0
+2086,"Season","Jefferson City","65101",2019-06-24,1
+2087,"Single Game","Columbia","65203",2023-11-10,0
+2088,"Mini Plan","Columbia","65203",2022-04-10,1
+2089,"Single Game","Columbia","65203",2026-04-20,1
+2090,"Group","St. Louis","63110",2020-12-03,1
+2091,"Single Game","Kansas City","64111",2022-03-13,1
+2092,"Single Game","Columbia","65203",2020-09-17,0
+2093,"Mini Plan","Columbia","65201",2020-03-15,0
+2094,"Single Game","Fayette","65248",2026-04-22,1
+2095,"Single Game","Hallsville","65255",2026-04-07,1
+2096,"Single Game","Moberly","65270",2026-04-09,1
+2097,"Season","Jefferson City","65101",2023-12-24,1
+2098,"Single Game","Boonville","65233",2026-03-21,1
+2099,"Single Game","Fayette","65248",2026-04-22,1
+2100,"Single Game","Mexico","65265",2026-04-22,1
+2101,"Single Game","Mexico","65265",2026-04-10,1
+2102,"Single Game","Hallsville","65255",2026-04-11,0
+2103,"Single Game","Moberly","65270",2026-04-10,0
+2104,"Mini Plan","Boonville","65233",2019-02-22,0
+2105,"Mini Plan","Columbia","65203",2026-03-08,1
+2106,"Single Game","Fulton","65251",2026-04-10,0
+2107,"Season","Columbia","65201",2022-07-11,0
+2108,"Single Game","Columbia","65203",2026-04-07,1
+2109,"Mini Plan","Moberly","65270",2020-03-27,1
+2110,"Mini Plan","St. Louis","63110",2024-12-06,0
+2111,"Single Game","Boonville","65233",2019-04-11,1
+2112,"Single Game","Centralia","65240",2026-04-22,0
+2113,"Mini Plan","Mexico","65265",2022-09-07,0
+2114,"Single Game","Fayette","65248",2026-03-30,1
+2115,"Mini Plan","Columbia","65203",2026-03-14,0
+2116,"Single Game","Fayette","65248",2026-04-05,1
+2117,"Single Game","Columbia","65202",2019-01-19,1
+2118,"Single Game","Hallsville","65255",2018-06-17,0
+2119,"Season","Columbia","65201",2025-10-25,1
+2120,"Single Game","Hallsville","65255",2026-04-22,1
+2121,"Single Game","Columbia","65203",2026-04-08,1
+2122,"Single Game","Ashland","65010",2026-04-20,1
+2123,"Single Game","Columbia","65203",2020-11-10,0
+2124,"Single Game","Fayette","65248",2020-06-11,0
+2125,"Single Game","Moberly","65270",2023-09-18,1
+2126,"Sponsor","Boonville","65233",2020-07-05,0
+2127,"Single Game","Kansas City","64111",2026-04-20,1
+2128,"Single Game","Columbia","65201",2026-04-11,1
+2129,"Single Game","Columbia","65201",2026-04-19,1
+2130,"Single Game","Fayette","65248",2026-04-09,1
+2131,"Mini Plan","Mexico","65265",2026-03-10,1
+2132,"Single Game","Columbia","65203",2023-10-03,1
+2133,"Mini Plan","Columbia","65201",2026-04-03,0
+2134,"Mini Plan","Fayette","65248",2026-03-13,1
+2135,"Mini Plan","Kansas City","64111",2019-10-30,1
+2136,"Single Game","Moberly","65270",2026-04-09,1
+2137,"Single Game","Jefferson City","65109",2026-04-10,0
+2138,"Season","Jefferson City","65109",2018-09-03,1
+2139,"Single Game","Moberly","65270",2025-01-19,1
+2140,"Single Game","Hallsville","65255",2026-04-03,1
+2141,"Single Game","Kansas City","64111",2026-03-12,1
+2142,"Single Game","Fulton","65251",2021-04-08,0
+2143,"Single Game","Moberly","65270",2018-09-23,1
+2144,"Single Game","Columbia","65201",2026-04-05,0
+2145,"Single Game","Jefferson City","65101",2026-04-09,0
+2146,"Mini Plan","Ashland","65010",2026-02-09,1
+2147,"Single Game","Boonville","65233",2026-03-21,1
+2148,"Single Game","Columbia","65201",2026-03-22,1
+2149,"Single Game","Jefferson City","65101",2026-04-09,1
+2150,"Mini Plan","Columbia","65201",2020-03-13,0
+2151,"Mini Plan","Jefferson City","65101",2026-03-13,1
+2152,"Single Game","Moberly","65270",2026-04-24,1
+2153,"Single Game","Boonville","65233",2026-04-02,1
+2154,"Single Game","Fayette","65248",2026-04-23,1
+2155,"Single Game","Mexico","65265",2025-04-22,1
+2156,"Single Game","Ashland","65010",2026-04-17,0
+2157,"Single Game","Columbia","65201",2026-04-21,1
+2158,"Single Game","Columbia","65201",2026-04-20,1
+2159,"Single Game","St. Louis","63110",2026-04-16,0
+2160,"Single Game","Columbia","65203",2026-04-15,1
+2161,"Season","Fulton","65251",2024-10-03,0
+2162,"Single Game","Columbia","65201",2026-04-03,1
+2163,"Single Game","Columbia","65203",2026-03-31,0
+2164,"Single Game","Columbia","65203",2026-04-24,1
+2165,"Single Game","Jefferson City","65109",2026-04-20,1
+2166,"Single Game","St. Louis","63110",2026-04-23,1
+2167,"Single Game","Kansas City","64111",2024-10-08,0
+2168,"Single Game","Fulton","65251",2026-04-08,1
+2169,"Mini Plan","Ashland","65010",2022-10-02,1
+2170,"Mini Plan","Hallsville","65255",2026-03-28,1
+2171,"Single Game","Columbia","65201",2026-04-03,1
+2172,"Single Game","Mexico","65265",2026-04-09,1
+2173,"Single Game","Centralia","65240",2026-04-15,0
+2174,"Season","Moberly","65270",2018-07-28,1
+2175,"Single Game","Columbia","65203",2026-04-11,1
+2176,"Single Game","Mexico","65265",2024-02-25,0
+2177,"Season","Hallsville","65255",2022-10-26,1
+2178,"Single Game","Mexico","65265",2026-04-11,0
+2179,"Group","Fulton","65251",2026-03-24,0
+2180,"Single Game","Fulton","65251",2025-08-08,0
+2181,"Mini Plan","Columbia","65203",2025-08-13,0
+2182,"Single Game","Hallsville","65255",2026-04-01,1
+2183,"Single Game","Columbia","65203",2024-12-25,0
+2184,"Single Game","Hallsville","65255",2026-04-20,0
+2185,"Mini Plan","Hallsville","65255",2026-03-28,0
+2186,"Sponsor","Hallsville","65255",2019-01-11,1
+2187,"Group","Ashland","65010",2020-05-04,1
+2188,"Single Game","Jefferson City","65101",2026-04-10,1
+2189,"Mini Plan","Centralia","65240",2026-04-01,1
+2190,"Single Game","Hallsville","65255",2026-04-18,0
+2191,"Mini Plan","Columbia","65203",2019-08-05,1
+2192,"Single Game","Columbia","65203",2026-04-10,0
+2193,"Season","Hallsville","65255",2022-01-27,1
+2194,"Single Game","Kansas City","64111",2026-04-24,1
+2195,"Single Game","Fayette","65248",2026-04-10,1
+2196,"Season","Columbia","65203",2023-02-20,1
+2197,"Single Game","Fayette","65248",2026-04-07,1
+2198,"Single Game","Hallsville","65255",2026-03-31,0
+2199,"Season","Mexico","65265",2022-08-10,1
+2200,"Single Game","Jefferson City","65101",2021-04-18,0
+2201,"Single Game","Columbia","65203",2022-04-09,0
+2202,"Single Game","Hallsville","65255",2026-04-10,1
+2203,"Single Game","Hallsville","65255",2026-04-07,0
+2204,"Single Game","Boonville","65233",2026-04-09,0
+2205,"Season","Ashland","65010",2021-11-10,0
+2206,"Single Game","Boonville","65233",2026-04-09,0
+2207,"Single Game","Centralia","65240",2026-04-18,1
+2208,"Single Game","Columbia","65203",2026-04-04,0
+2209,"Season","Jefferson City","65101",2022-06-20,1
+2210,"Group","Fayette","65248",2025-06-28,1
+2211,"Season","Hallsville","65255",2018-08-18,0
+2212,"Single Game","Columbia","65203",2025-01-18,1
+2213,"Single Game","Columbia","65202",2026-04-10,1
+2214,"Single Game","Mexico","65265",2026-04-09,1
+2215,"Single Game","Columbia","65201",2026-04-10,1
+2216,"Season","Columbia","65201",2019-07-05,1
+2217,"Single Game","Columbia","65201",2026-04-11,0
+2218,"Single Game","Centralia","65240",2026-04-09,0
+2219,"Single Game","Ashland","65010",2026-04-01,0
+2220,"Mini Plan","Hallsville","65255",2018-07-08,0
+2221,"Single Game","Moberly","65270",2026-04-09,0
+2222,"Single Game","Columbia","65202",2023-01-13,1
+2223,"Single Game","Centralia","65240",2026-04-23,1
+2224,"Single Game","Columbia","65201",2026-04-22,0
+2225,"Single Game","Kansas City","64111",2026-04-05,1
+2226,"Single Game","Fulton","65251",2020-08-11,0
+2227,"Single Game","Columbia","65201",2026-04-05,1
+2228,"Single Game","Columbia","65203",2026-03-29,1
+2229,"Single Game","Columbia","65201",2026-04-09,0
+2230,"Single Game","Fayette","65248",2026-04-12,0
+2231,"Single Game","Columbia","65202",2020-10-29,1
+2232,"Single Game","Mexico","65265",2026-04-05,0
+2233,"Single Game","Columbia","65202",2026-04-22,1
+2234,"Single Game","Fulton","65251",2026-04-09,0
+2235,"Single Game","Boonville","65233",2026-04-04,0
+2236,"Single Game","Ashland","65010",2020-12-16,0
+2237,"Single Game","Fayette","65248",2026-04-06,0
+2238,"Group","Moberly","65270",2023-12-21,1
+2239,"Single Game","Columbia","65203",2026-04-03,1
+2240,"Single Game","Columbia","65201",2021-04-14,0
+2241,"Season","St. Louis","63110",2018-04-09,1
+2242,"Single Game","Fayette","65248",2026-04-23,0
+2243,"Season","Columbia","65201",2019-12-06,1
+2244,"Single Game","Columbia","65203",2019-12-26,1
+2245,"Single Game","Ashland","65010",2026-04-11,1
+2246,"Mini Plan","Fayette","65248",2026-02-08,1
+2247,"Season","Mexico","65265",2022-12-23,1
+2248,"Single Game","Kansas City","64111",2026-04-04,1
+2249,"Mini Plan","Boonville","65233",2026-02-20,1
+2250,"Mini Plan","Kansas City","64111",2021-11-25,1
+2251,"Season","Columbia","65202",2024-06-27,1
+2252,"Single Game","Columbia","65201",2026-04-11,1
+2253,"Single Game","Columbia","65203",2026-04-16,0
+2254,"Single Game","Hallsville","65255",2020-03-22,1
+2255,"Group","Boonville","65233",2026-04-21,1
+2256,"Single Game","Ashland","65010",2026-04-06,1
+2257,"Single Game","Boonville","65233",2026-03-31,1
+2258,"Single Game","St. Louis","63110",2021-05-14,1
+2259,"Sponsor","Centralia","65240",2020-09-29,1
+2260,"Single Game","Centralia","65240",2020-04-15,1
+2261,"Single Game","Jefferson City","65101",2018-05-23,1
+2262,"Single Game","Mexico","65265",2025-05-12,1
+2263,"Single Game","Moberly","65270",2026-04-09,1
+2264,"Single Game","Columbia","65201",2026-04-06,0
+2265,"Single Game","Fulton","65251",2026-04-02,0
+2266,"Single Game","Fayette","65248",2025-06-30,0
+2267,"Single Game","Centralia","65240",2026-04-05,1
+2268,"Mini Plan","Columbia","65203",2024-10-05,1
+2269,"Single Game","Jefferson City","65109",2026-04-21,0
+2270,"Single Game","St. Louis","63110",2026-03-22,1
+2271,"Single Game","Columbia","65201",2022-07-10,0
+2272,"Single Game","Moberly","65270",2026-04-09,0
+2273,"Season","Fayette","65248",2020-08-05,0
+2274,"Season","Centralia","65240",2022-09-12,1
+2275,"Single Game","Fayette","65248",2026-04-11,1
+2276,"Single Game","Centralia","65240",2022-08-19,1
+2277,"Single Game","Jefferson City","65101",2026-04-10,0
+2278,"Single Game","Centralia","65240",2026-04-07,1
+2279,"Single Game","Columbia","65203",2026-04-21,1
+2280,"Single Game","Hallsville","65255",2020-06-25,1
+2281,"Single Game","Columbia","65201",2026-04-11,0
+2282,"Single Game","Boonville","65233",2026-04-09,1
+2283,"Single Game","Fulton","65251",2026-04-11,0
+2284,"Single Game","Columbia","65203",2026-04-10,0
+2285,"Single Game","Mexico","65265",2026-04-24,0
+2286,"Single Game","Kansas City","64111",2024-08-08,1
+2287,"Single Game","Columbia","65201",2025-06-22,0
+2288,"Single Game","Columbia","65202",2024-08-19,0
+2289,"Single Game","Ashland","65010",2026-04-23,1
+2290,"Single Game","Boonville","65233",2022-10-25,0
+2291,"Single Game","Columbia","65202",2026-04-22,1
+2292,"Single Game","Fayette","65248",2026-04-07,0
+2293,"Group","Moberly","65270",2025-02-17,1
+2294,"Single Game","Hallsville","65255",2026-04-20,1
+2295,"Single Game","Boonville","65233",2026-04-11,1
+2296,"Season","Centralia","65240",2024-12-09,1
+2297,"Mini Plan","Columbia","65202",2020-05-29,1
+2298,"Single Game","Fulton","65251",2026-04-11,1
+2299,"Single Game","Kansas City","64111",2026-04-09,1
+2300,"Single Game","Columbia","65201",2026-04-09,0
+2301,"Single Game","Moberly","65270",2026-04-07,1
+2302,"Mini Plan","St. Louis","63110",2020-06-07,1
+2303,"Single Game","Jefferson City","65101",2026-04-05,0
+2304,"Single Game","Ashland","65010",2024-08-07,0
+2305,"Single Game","Moberly","65270",2026-04-18,1
+2306,"Single Game","Jefferson City","65101",2018-04-09,1
+2307,"Single Game","Columbia","65203",2026-04-09,1
+2308,"Sponsor","Fayette","65248",2018-06-25,0
+2309,"Single Game","Fayette","65248",2026-04-10,1
+2310,"Single Game","Fulton","65251",2026-04-06,0
+2311,"Single Game","Kansas City","64111",2026-04-08,1
+2312,"Season","Boonville","65233",2020-06-30,1
+2313,"Single Game","Mexico","65265",2022-09-10,1
+2314,"Single Game","Jefferson City","65109",2020-09-30,1
+2315,"Single Game","Fulton","65251",2021-10-11,0
+2316,"Single Game","Fayette","65248",2026-03-29,0
+2317,"Single Game","Ashland","65010",2026-04-10,1
+2318,"Single Game","St. Louis","63110",2026-04-11,1
+2319,"Single Game","Kansas City","64111",2026-04-23,0
+2320,"Single Game","Fulton","65251",2024-11-22,1
+2321,"Single Game","Columbia","65201",2018-08-18,1
+2322,"Single Game","Centralia","65240",2026-04-17,1
+2323,"Single Game","Columbia","65201",2026-04-18,0
+2324,"Single Game","Kansas City","64111",2026-04-21,1
+2325,"Single Game","Hallsville","65255",2026-04-11,1
+2326,"Season","Fayette","65248",2021-09-24,1
+2327,"Single Game","Columbia","65203",2020-12-25,1
+2328,"Group","Mexico","65265",2021-06-30,1
+2329,"Mini Plan","Boonville","65233",2020-04-25,1
+2330,"Single Game","Ashland","65010",2019-02-05,0
+2331,"Single Game","Hallsville","65255",2026-04-11,1
+2332,"Single Game","Columbia","65203",2020-02-23,0
+2333,"Single Game","Jefferson City","65101",2021-02-04,0
+2334,"Season","Moberly","65270",2018-10-31,0
+2335,"Single Game","Moberly","65270",2026-04-05,0
+2336,"Season","Columbia","65201",2025-06-30,0
+2337,"Season","Columbia","65203",2018-07-17,0
+2338,"Single Game","Fulton","65251",2026-04-09,1
+2339,"Single Game","St. Louis","63110",2026-04-06,0
+2340,"Single Game","Columbia","65201",2026-04-08,1
+2341,"Single Game","Mexico","65265",2023-11-02,1
+2342,"Single Game","St. Louis","63110",2021-06-22,1
+2343,"Single Game","Mexico","65265",2026-04-05,0
+2344,"Season","Centralia","65240",2019-12-26,0
+2345,"Single Game","Moberly","65270",2021-10-21,1
+2346,"Single Game","Centralia","65240",2026-04-02,0
+2347,"Single Game","Jefferson City","65109",2026-04-20,1
+2348,"Mini Plan","Columbia","65203",2023-03-22,1
+2349,"Single Game","Mexico","65265",2026-04-12,0
+2350,"Single Game","Fayette","65248",2026-04-10,1
+2351,"Group","Hallsville","65255",2022-11-01,0
+2352,"Single Game","Moberly","65270",2026-04-19,0
+2353,"Single Game","Jefferson City","65109",2026-04-06,0
+2354,"Single Game","Columbia","65203",2026-04-10,1
+2355,"Single Game","Boonville","65233",2023-10-24,1
+2356,"Single Game","Mexico","65265",2026-04-21,0
+2357,"Single Game","Fulton","65251",2020-07-20,1
+2358,"Single Game","Mexico","65265",2018-10-24,0
+2359,"Group","Jefferson City","65101",2018-04-21,0
+2360,"Single Game","Fulton","65251",2026-04-10,0
+2361,"Season","Fulton","65251",2018-07-21,1
+2362,"Single Game","Columbia","65202",2026-04-09,1
+2363,"Single Game","Columbia","65203",2026-04-11,1
+2364,"Mini Plan","Ashland","65010",2026-02-12,0
+2365,"Single Game","Moberly","65270",2025-01-26,1
+2366,"Mini Plan","St. Louis","63110",2019-12-17,1
+2367,"Season","Columbia","65201",2023-03-29,0
+2368,"Single Game","Moberly","65270",2026-04-14,0
+2369,"Single Game","Hallsville","65255",2026-04-10,1
+2370,"Single Game","Fayette","65248",2026-03-28,1
+2371,"Single Game","Hallsville","65255",2024-07-12,1
+2372,"Season","Columbia","65201",2023-10-31,1
+2373,"Single Game","Boonville","65233",2025-05-31,0
+2374,"Sponsor","Jefferson City","65101",2024-02-15,1
+2375,"Single Game","Boonville","65233",2026-04-09,1
+2376,"Single Game","Columbia","65201",2025-10-03,0
+2377,"Single Game","Ashland","65010",2026-04-11,1
+2378,"Single Game","Moberly","65270",2021-09-27,0
+2379,"Single Game","Ashland","65010",2026-04-05,0
+2380,"Single Game","Jefferson City","65109",2026-04-03,1
+2381,"Single Game","Ashland","65010",2023-05-16,1
+2382,"Single Game","Boonville","65233",2019-06-05,1
+2383,"Single Game","Moberly","65270",2026-04-09,1
+2384,"Single Game","St. Louis","63110",2019-04-15,1
+2385,"Single Game","Fulton","65251",2018-05-26,0
+2386,"Single Game","Ashland","65010",2026-04-10,1
+2387,"Single Game","Ashland","65010",2026-04-10,0
+2388,"Single Game","Columbia","65203",2026-04-21,1
+2389,"Single Game","Centralia","65240",2020-09-07,1
+2390,"Single Game","Jefferson City","65101",2026-04-10,0
+2391,"Season","Hallsville","65255",2022-11-02,1
+2392,"Season","Hallsville","65255",2022-03-22,1
+2393,"Single Game","Centralia","65240",2026-04-06,1
+2394,"Mini Plan","Fulton","65251",2026-03-25,1
+2395,"Single Game","Columbia","65203",2025-02-22,0
+2396,"Single Game","Jefferson City","65101",2026-04-01,1
+2397,"Single Game","Columbia","65202",2020-04-01,0
+2398,"Single Game","Hallsville","65255",2026-04-11,0
+2399,"Group","St. Louis","63110",2022-04-21,1
+2400,"Single Game","Columbia","65203",2018-07-31,1
+2401,"Single Game","Columbia","65201",2026-04-10,1
+2402,"Single Game","Columbia","65201",2026-04-20,0
+2403,"Single Game","Kansas City","64111",2024-08-06,1
+2404,"Mini Plan","Ashland","65010",2019-01-15,0
+2405,"Season","Centralia","65240",2021-06-20,0
+2406,"Single Game","Columbia","65203",2026-04-02,1
+2407,"Single Game","St. Louis","63110",2026-04-04,1
+2408,"Mini Plan","Columbia","65201",2021-02-04,1
+2409,"Single Game","Fulton","65251",2026-04-08,1
+2410,"Single Game","St. Louis","63110",2026-04-06,0
+2411,"Single Game","Moberly","65270",2024-03-26,1
+2412,"Single Game","Columbia","65203",2018-04-20,0
+2413,"Sponsor","Mexico","65265",2022-12-20,1
+2414,"Group","Columbia","65203",2023-06-26,1
+2415,"Single Game","Hallsville","65255",2026-04-09,1
+2416,"Single Game","Fulton","65251",2026-04-09,1
+2417,"Season","Jefferson City","65109",2018-11-18,1
+2418,"Season","Columbia","65203",2019-05-03,0
+2419,"Single Game","Kansas City","64111",2026-04-09,0
+2420,"Single Game","Columbia","65201",2025-06-02,1
+2421,"Group","St. Louis","63110",2019-02-07,1
+2422,"Mini Plan","Kansas City","64111",2025-05-02,1
+2423,"Single Game","Mexico","65265",2026-04-10,0
+2424,"Single Game","Moberly","65270",2026-04-16,1
+2425,"Season","Columbia","65203",2023-04-05,1
+2426,"Single Game","Columbia","65203",2026-04-10,1
+2427,"Mini Plan","Kansas City","64111",2020-02-03,1
+2428,"Single Game","Moberly","65270",2026-04-07,1
+2429,"Season","Hallsville","65255",2024-11-01,1
+2430,"Season","Columbia","65203",2020-09-08,0
+2431,"Single Game","Columbia","65201",2026-04-02,0
+2432,"Single Game","Boonville","65233",2021-09-06,1
+2433,"Single Game","St. Louis","63110",2023-02-27,1
+2434,"Single Game","Jefferson City","65109",2026-04-09,0
+2435,"Single Game","St. Louis","63110",2019-06-10,1
+2436,"Single Game","Centralia","65240",2020-05-26,0
+2437,"Group","Fayette","65248",2025-03-21,1
+2438,"Single Game","Centralia","65240",2026-04-04,1
+2439,"Mini Plan","Columbia","65201",2026-03-21,0
+2440,"Single Game","Kansas City","64111",2026-03-23,0
+2441,"Single Game","Kansas City","64111",2026-04-18,1
+2442,"Single Game","Columbia","65202",2026-04-21,0
+2443,"Single Game","Hallsville","65255",2026-04-08,1
+2444,"Mini Plan","St. Louis","63110",2023-09-28,1
+2445,"Single Game","Mexico","65265",2026-04-11,1
+2446,"Single Game","Kansas City","64111",2018-11-01,1
+2447,"Single Game","Moberly","65270",2026-04-10,1
+2448,"Season","St. Louis","63110",2024-05-30,0
+2449,"Single Game","Jefferson City","65101",2026-04-14,1
+2450,"Season","Columbia","65201",2018-08-19,1
+2451,"Single Game","Ashland","65010",2026-04-14,1
+2452,"Mini Plan","Boonville","65233",2026-02-07,1
+2453,"Single Game","Jefferson City","65109",2026-04-12,1
+2454,"Single Game","Jefferson City","65109",2026-04-17,1
+2455,"Single Game","Hallsville","65255",2026-03-20,0
+2456,"Single Game","Centralia","65240",2024-01-07,0
+2457,"Single Game","Moberly","65270",2026-04-19,0
+2458,"Single Game","Moberly","65270",2026-04-01,0
+2459,"Single Game","Hallsville","65255",2026-04-20,1
+2460,"Mini Plan","Columbia","65203",2026-03-18,0
+2461,"Mini Plan","Columbia","65203",2024-10-13,0
+2462,"Season","Mexico","65265",2021-08-12,0
+2463,"Mini Plan","Columbia","65202",2026-03-15,1
+2464,"Mini Plan","Columbia","65203",2024-01-29,1
+2465,"Single Game","Kansas City","64111",2020-01-13,1
+2466,"Single Game","Columbia","65201",2022-01-19,0
+2467,"Single Game","Moberly","65270",2026-04-10,1
+2468,"Single Game","Columbia","65201",2026-04-08,1
+2469,"Single Game","St. Louis","63110",2026-04-09,1
+2470,"Single Game","Fayette","65248",2026-04-09,0
+2471,"Mini Plan","Moberly","65270",2024-04-04,1
+2472,"Single Game","Fulton","65251",2019-11-22,0
+2473,"Single Game","Moberly","65270",2020-11-18,1
+2474,"Mini Plan","Mexico","65265",2026-03-20,1
+2475,"Season","Centralia","65240",2023-05-04,1
+2476,"Single Game","Centralia","65240",2020-01-09,1
+2477,"Mini Plan","St. Louis","63110",2026-02-25,1
+2478,"Single Game","Hallsville","65255",2026-04-10,1
+2479,"Single Game","Boonville","65233",2022-01-23,1
+2480,"Single Game","Moberly","65270",2018-09-03,0
+2481,"Single Game","Jefferson City","65109",2025-03-24,1
+2482,"Mini Plan","Jefferson City","65109",2026-02-15,1
+2483,"Single Game","Columbia","65201",2026-04-20,1
+2484,"Season","Jefferson City","65109",2023-05-01,1
+2485,"Single Game","Boonville","65233",2026-04-20,1
+2486,"Mini Plan","St. Louis","63110",2024-08-20,0
+2487,"Single Game","Fayette","65248",2026-04-16,0
+2488,"Single Game","Fayette","65248",2026-04-05,1
+2489,"Single Game","Fulton","65251",2026-04-05,0
+2490,"Single Game","Columbia","65203",2026-03-17,0
+2491,"Mini Plan","Ashland","65010",2024-08-01,0
+2492,"Single Game","Jefferson City","65101",2026-04-21,1
+2493,"Single Game","Columbia","65201",2022-12-02,0
+2494,"Single Game","Moberly","65270",2023-03-22,0
+2495,"Mini Plan","Fulton","65251",2018-10-30,0
+2496,"Single Game","Boonville","65233",2024-05-26,1
+2497,"Group","Boonville","65233",2022-10-17,0
+2498,"Single Game","Columbia","65201",2026-03-28,1
+2499,"Single Game","Centralia","65240",2020-07-30,1
+2500,"Single Game","Jefferson City","65109",2026-04-11,1
